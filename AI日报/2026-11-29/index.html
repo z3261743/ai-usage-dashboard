@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+<title>AI 日报 — 2026-11-29</title>
+<style>/* 同上 serve_kb.py 的样式 */
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;background:#f5f5f5;color:#333;line-height:1.8;-webkit-text-size-adjust:100%}
+.container{max-width:720px;margin:0 auto;padding:16px}
+.header-bar{background:linear-gradient(135deg,#1a1a2e,#16213e);color:#fff;padding:16px 20px;display:flex;align-items:center;justify-content:space-between}
+.header-bar h1{font-size:1.2rem;font-weight:600}
+.header-bar .subtitle{font-size:.8rem;opacity:.7}
+.article{background:#fff;border-radius:12px;padding:24px 20px;box-shadow:0 1px 4px rgba(0,0,0,.06);margin:16px 0}
+.article h2{font-size:1.15rem;color:#1a1a2e;margin-bottom:8px}
+.article h2 a{color:#1a1a2e;text-decoration:none}
+.article .source{font-size:.8rem;color:#888;margin-bottom:12px;display:flex;gap:12px}
+.article img{max-width:100%;height:auto;border-radius:8px}
+.article p{margin:8px 0}
+.article a{color:#4a6cf7;word-break:break-all}
+.article pre{background:#1e1e2e;color:#cdd6f4;padding:16px;border-radius:8px;overflow-x:auto;font-size:.85rem;margin:12px 0}
+.article code{font-family:'SF Mono',Monaco,monospace;font-size:.9em}
+.article blockquote{border-left:3px solid #4a6cf7;padding:8px 16px;margin:12px 0;background:#f0f3ff;border-radius:0 8px 8px 0;color:#555}
+.index-link{display:inline-block;padding:10px 16px;background:#4a6cf7;color:#fff;border-radius:8px;text-decoration:none;font-size:.95rem;margin-bottom:16px}
+.day-heading{font-size:1.3rem;color:#1a1a2e;padding:16px 0 8px;border-bottom:2px solid #4a6cf7;margin-bottom:16px}
+</style>
+</head>
+<body>
+<div class="header-bar">
+    <div><h1>🤖 AI 日报</h1><div class="subtitle">2026-11-29</div></div>
+</div>
+<div class="container">
+    <a href="../" class="index-link">← 返回日报列表</a>
+    <div class="day-heading">📅 2026-11-29</div>
+    <div class="article">
+<h2><a href="https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/" target="_blank" rel="noopener">代码驱动的AI插图比专用图像模型生成的图像更有用</a></h2>
+<div class="source">
+    <span>📰 Simon Willison&#x27;s Weblog</span>
+    <span>🕐 2026-11-29 01:45</span>
+    <span>🔗 <a href="https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/" target="_blank" rel="noopener">原文</a></span>
+</div>
+<div class="content">2026年下半年发布的前沿LLM呈现出一个有趣趋势：它们在视觉推理和创意“设计”方面远胜前代。若要求这些文本输出模型生成2D图像（或此前讨论过的3D模型），很可能获得实用甚至颇具美感的结果。最关键的是，由于这些图像由代码定义，你（或模型）可进一步编辑，而不会出现文本输入、图像输出模型迭代时的怪异问题。Gemini 4 Neon因其2D设计能力引发关注，我决定在AI Studio中试用，初始prompt为：创建一个SVG海报，宣传……</div>
+</div>
+<div class="article">
+<h2><a href="https://huggingface.co/blog/video_gen" target="_blank" rel="noopener">Diffusers 中开放视频生成模型的现状</a></h2>
+<div class="source">
+    <span>📰 Hugging Face - Blog</span>
+    <span>🕐 2025-01-27 08:00</span>
+    <span>🔗 <a href="https://huggingface.co/blog/video_gen" target="_blank" rel="noopener">原文</a></span>
+</div>
+<div class="content"># Diffusers中开源视频生成模型的现状
+
+去年OpenAI的Sora演示标志着AI生成视频的重大进步，展示了视频生成模型的潜力。此后，视频生成领域竞争日益激烈，Google的Veo2、Minimax、Runway的Gen3 Alpha、Kling、Pika和Luma Lab的Dream Machine等模型纷纷涌现。开源领域也出现了CogVideoX、Mochi-1、Hunyuan、Allegro和LTX Video等视频生成模型。视频社区是否迎来了自己的“Stable Diffusion时刻”？本文将简要概述视频生成模型的现状及开源领域的进展。</div>
+</div>
+<div class="article">
+<h2><a href="https://huggingface.co/blog/smolagents-can-see" target="_blank" rel="noopener">我们现在在smolagents中支持VLMs了！</a></h2>
+<div class="source">
+    <span>📰 Hugging Face - Blog</span>
+    <span>🕐 2025-01-24 08:00</span>
+    <span>🔗 <a href="https://huggingface.co/blog/smolagents-can-see" target="_blank" rel="noopener">原文</a></span>
+</div>
+<div class="content"># 我们刚刚为 smolagents 赋予了视觉能力
+
+> 你这假冒为善的人，先去掉自己眼中的梁木，然后才能看得清楚，去掉你弟兄眼中的刺。*马太福音 7:3-5*
+
+## 摘要
+
+我们为 smolagents 新增了视觉支持，使其能够在 agentic pipelines 中原生使用 vision language models。
+
+## 目录
+
+- 概述
+- 我们如何为 smolagents 赋予视觉能力
+- 如何创建一个具备视觉能力的 Web 浏览 agent
+- 后续步骤
+
+## 概述
+
+在 agentic 世界中，许多能力都被一堵视觉之墙所阻挡。一个常见的例子是网页浏览：网页包含丰富的视觉内容，仅通过提取文本永远无法完整还原这些信息，比如物体的相对位置、通过颜色传递的信息、特定图标……在这种情况下，视觉是真正的超能力……</div>
+</div>
+<div class="article">
+<h2><a href="https://openai.com/index/computer-using-agent" target="_blank" rel="noopener">计算机使用代理</a></h2>
+<div class="source">
+    <span>📰 OpenAI News</span>
+    <span>🕐 2025-01-23 18:00</span>
+    <span>🔗 <a href="https://openai.com/index/computer-using-agent" target="_blank" rel="noopener">原文</a></span>
+</div>
+<div class="content"></div>
+</div>
+<div class="article">
+<h2><a href="https://openai.com/index/introducing-operator" target="_blank" rel="noopener">引入 Operator</a></h2>
+<div class="source">
+    <span>📰 OpenAI News</span>
+    <span>🕐 2025-01-23 18:00</span>
+    <span>🔗 <a href="https://openai.com/index/introducing-operator" target="_blank" rel="noopener">原文</a></span>
+</div>
+<div class="content"></div>
+</div>
+<div class="article">
+<h2><a href="https://openai.com/index/operator-system-card" target="_blank" rel="noopener">操作员系统卡</a></h2>
+<div class="source">
+    <span>📰 OpenAI News</span>
+    <span>🕐 2025-01-23 18:00</span>
+    <span>🔗 <a href="https://openai.com/index/operator-system-card" target="_blank" rel="noopener">原文</a></span>
+</div>
+<div class="content">本文借鉴OpenAI既有的安全框架，概述了我们的多层防护方法，包括已实施的模型与产品缓解措施，用以防范提示工程和jailbreaks、保护隐私与安全，并详述了外部red teaming工作、安全评估以及持续完善这些防护措施的进展。</div>
+</div>
+<div class="article">
+<h2><a href="https://huggingface.co/blog/nvidia/kvpress" target="_blank" rel="noopener">掌握KVPress：驾驭LLMs中的长上下文</a></h2>
+<div class="source">
+    <span>📰 Hugging Face - Blog</span>
+    <span>🕐 2025-01-23 16:03</span>
+    <span>🔗 <a href="https://huggingface.co/blog/nvidia/kvpress" target="_blank" rel="noopener">原文</a></span>
+</div>
+<div class="content"></div>
+</div>
+<div class="article">
+<h2><a href="https://huggingface.co/blog/smolervlm" target="_blank" rel="noopener">SmolVLM 变得更小——推出 256M 和 500M 模型！</a></h2>
+<div class="source">
+    <span>📰 Hugging Face - Blog</span>
+    <span>🕐 2025-01-23 08:00</span>
+    <span>🔗 <a href="https://huggingface.co/blog/smolervlm" target="_blank" rel="noopener">原文</a></span>
+</div>
+<div class="content">## TLDR 我们很高兴宣布 SmolVLM 家族新增两款模型：SmolVLM-256M 和 SmolVLM-500M。没错——256M 参数，使其成为全球最小的 Vision Language Model！我们基于从 SmolVLM 2B 中学到的一切，专注于效率、数据混合和新的设计权衡。我们很高兴推出这对模型，它们以极小的体积保留了强大的多模态性能。本次发布包含四个 checkpoint：两个 base 模型和两个 instruction fine-tuned 模型，规模分别为 256M 和 500M 参数。这些模型可直接加载到 transformers、MLX 和 ONNX，我们还提供了 transformers 和 WebGPU（配合 ONNX）的 demo。你可以在这里找到本次发布的全部模型和 demo。 ## 目录 - 概述 -...</div>
+</div>
+<div class="article">
+<h2><a href="https://openai.com/index/bertelsmann-powers-creativity-and-productivity-with-openai" target="_blank" rel="noopener">贝塔斯曼借助OpenAI提升创造力和生产力</a></h2>
+<div class="source">
+    <span>📰 OpenAI News</span>
+    <span>🕐 2025-01-23 01:00</span>
+    <span>🔗 <a href="https://openai.com/index/bertelsmann-powers-creativity-and-productivity-with-openai" target="_blank" rel="noopener">原文</a></span>
+</div>
+<div class="content">贝塔斯曼，这家总部位于德国的全球媒体、服务和教育公司，将在其全球多个品牌中整合OpenAI的技术。</div>
+</div>
+<div class="article">
+<h2><a href="https://openai.com/index/trading-inference-time-compute-for-adversarial-robustness" target="_blank" rel="noopener">用推理时计算换取对抗鲁棒性</a></h2>
+<div class="source">
+    <span>📰 OpenAI News</span>
+    <span>🕐 2025-01-22 18:00</span>
+    <span>🔗 <a href="https://openai.com/index/trading-inference-time-compute-for-adversarial-robustness" target="_blank" rel="noopener">原文</a></span>
+</div>
+<div class="content">用推理时间计算换取对抗鲁棒性</div>
+</div>
+    <div style="text-align:center;padding:24px;color:#aaa;font-size:.85rem">
+        由 Hermes Agent 自动生成 · AI 日报
+    </div>
+</div>
+</body>
+</html>
