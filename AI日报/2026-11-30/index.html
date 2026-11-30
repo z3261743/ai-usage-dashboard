@@ -33,6 +33,113 @@ body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;b
     <a href="../" class="index-link">← 返回日报列表</a>
     <div class="day-heading">📅 2026-11-30</div>
     <div class="article">
+<h2><a href="https://huggingface.co/blog/Arm/edge-ai-in-wonderland" target="_blank" rel="noopener">仙境中的边缘AI</a></h2>
+<div class="source">
+    <span>📰 Hugging Face - Blog</span>
+    <span>🕐 2026-11-30 19:16</span>
+    <span>🔗 <a href="https://huggingface.co/blog/Arm/edge-ai-in-wonderland" target="_blank" rel="noopener">原文</a></span>
+</div>
+<div class="content"></div>
+</div>
+<div class="article">
+<h2><a href="https://simonwillison.net/2026/Nov/29/lennys-podcast/" target="_blank" rel="noopener">Lenny播客：编码问题已解决——接下来我们该做什么？——西蒙·威利森</a></h2>
+<div class="source">
+    <span>📰 Simon Willison&#x27;s Weblog</span>
+    <span>🕐 2026-11-30 07:58</span>
+    <span>🔗 <a href="https://simonwillison.net/2026/Nov/29/lennys-podcast/" target="_blank" rel="noopener">原文</a></span>
+</div>
+<div class="content">Simon Willison第二次做客Lenny Rachitsky播客（11月16日录制），延续四月对话，探讨coding agents普及后软件工程领域十二个月来的变化。当被问及是否仍需要资深工程师时，他表示关键在于理解能构建什么、值得构建什么、权衡取舍、关注哪些特性，以及如何确保性能与安全等能力。</div>
+</div>
+<div class="article">
+<h2><a href="https://huggingface.co/blog/logits-processor-zoo" target="_blank" rel="noopener">使用NVIDIA的LogitsProcessorZoo控制语言模型生成</a></h2>
+<div class="source">
+    <span>📰 Hugging Face - Blog</span>
+    <span>🕐 2024-12-23 08:00</span>
+    <span>🔗 <a href="https://huggingface.co/blog/logits-processor-zoo" target="_blank" rel="noopener">原文</a></span>
+</div>
+<div class="content"># 使用NVIDIA的LogitsProcessorZoo控制语言模型生成
+
+使用语言模型生成文本通常涉及基于概率分布选择下一个token。像**贪婪搜索**这样的直接方法会选择最可能的token，但这可能导致输出过于通用或重复。为了增加多样性和控制力，更先进的**解码策略**（如beam search、nucleus sampling和top-k sampling）被广泛使用。这些由🤗 Transformers库支持的策略，让我们在塑造模型输出时拥有灵活性。但如果我们想更进一步，通过直接修改概率分布来**控制文本生成过程本身**呢？这正是**logit处理**发挥作用的地方。Hugging Face的……</div>
+</div>
+<div class="article">
+<h2><a href="https://openai.com/index/deliberative-alignment" target="_blank" rel="noopener">深思熟虑的对齐：推理使语言模型更安全</a></h2>
+<div class="source">
+    <span>📰 OpenAI News</span>
+    <span>🕐 2024-12-20 18:00</span>
+    <span>🔗 <a href="https://openai.com/index/deliberative-alignment" target="_blank" rel="noopener">原文</a></span>
+</div>
+<div class="content">审慎对齐：推理使语言模型更安全。介绍我们针对o1模型的新对齐策略，直接教授其安全规范及如何据此推理。</div>
+</div>
+<div class="article">
+<h2><a href="https://huggingface.co/blog/big-bench-audio-release" target="_blank" rel="noopener">使用Big Bench Audio评估音频推理</a></h2>
+<div class="source">
+    <span>📰 Hugging Face - Blog</span>
+    <span>🕐 2024-12-20 08:00</span>
+    <span>🔗 <a href="https://huggingface.co/blog/big-bench-audio-release" target="_blank" rel="noopener">原文</a></span>
+</div>
+<div class="content"># 使用Big Bench Audio评估音频推理能力
+
+原生Speech to Speech模型的出现为增强语音代理能力和简化语音工作流程带来了令人兴奋的机遇。然而，评估这种简化是否以模型性能为代价或引入其他权衡至关重要。为支持这一分析，Artificial Analysis发布了**Big Bench Audio**，这是一个用于评估音频语言模型推理能力的新评估数据集。该数据集将**Big Bench Hard**中的问题（因其对高级推理的严格测试而被选中）适配到音频领域。本文介绍了Big Bench Audio数据集以及GPT-4o和Gemini 1.5系列模型的初步基准测试结果。我们的分析考察了……</div>
+</div>
+<div class="article">
+<h2><a href="https://huggingface.co/blog/modernbert" target="_blank" rel="noopener">终于有了BERT的替代品：ModernBERT登场</a></h2>
+<div class="source">
+    <span>📰 Hugging Face - Blog</span>
+    <span>🕐 2024-12-19 08:00</span>
+    <span>🔗 <a href="https://huggingface.co/blog/modernbert" target="_blank" rel="noopener">原文</a></span>
+</div>
+<div class="content"># 终于有了BERT的替代品 ## 摘要 本文介绍ModernBERT，一系列最先进的仅编码器模型，全面超越老一代编码器，具有**8192**序列长度、更优下游性能和更快处理速度。ModernBERT可作为BERT类模型的*即插即用*替代品，提供**base**（149M参数）和**large**（395M参数）两种规模。点击查看如何在transformers中使用这些模型。ModernBERT将包含在`transformers` v4.48.0中。在此之前，需从主分支安装transformers：```sh pip install git+https://github.com/huggingface/transformers.git ``` 由于ModernBERT是掩码语言模型（MLM），可使用`fill-mask`管道或通过...加载。</div>
+</div>
+<div class="article">
+<h2><a href="https://huggingface.co/blog/bamba" target="_blank" rel="noopener">Bamba：推理高效的混合Mamba2模型</a></h2>
+<div class="source">
+    <span>📰 Hugging Face - Blog</span>
+    <span>🕐 2024-12-18 08:00</span>
+    <span>🔗 <a href="https://huggingface.co/blog/bamba" target="_blank" rel="noopener">原文</a></span>
+</div>
+<div class="content"># Bamba：推理高效的混合 Mamba2 模型 🐍
+
+## 摘要
+
+我们推出 **Bamba-9B**，这是一个由 IBM、Princeton、CMU 和 UIUC 基于**完全开放数据**训练的推理高效混合 Mamba2 模型。在推理阶段，该模型在 vLLM 中相比标准 transformer 实现了 2.5 倍吞吐量提升和 2 倍延迟加速。为促进社区实验，该模型可立即在 `transformers`、`vLLM`、`TRL` 和 `llama.cpp` 中使用。我们还发布了调优、训练和扩展预训练配方以及有状态数据加载器，并邀请社区进一步改进该模型。让我们共同克服 KV-cache 瓶颈！
+
+## 资源 📦
+
+1. Hugging Face Bamba 集合
+2. 包含推理、训练和调优脚本的 GitHub 仓库
+3. 数据加载器
+4.……</div>
+</div>
+<div class="article">
+<h2><a href="https://huggingface.co/blog/intel-gcp-c4" target="_blank" rel="noopener">在GCP第5代Xeon上对语言模型性能进行基准测试</a></h2>
+<div class="source">
+    <span>📰 Hugging Face - Blog</span>
+    <span>🕐 2024-12-17 08:00</span>
+    <span>🔗 <a href="https://huggingface.co/blog/intel-gcp-c4" target="_blank" rel="noopener">原文</a></span>
+</div>
+<div class="content">**摘要**：本文在Google Cloud的N2和C4两款基于Xeon的CPU实例上，对文本嵌入和文本生成两个代表性agentic AI工作负载组件进行了基准测试。结果显示，C4在文本嵌入上的吞吐量比N2高10至24倍，在文本生成上高2.3至3.6倍。考虑价格因素（C4每小时价格约为N2的1.3倍），C4在文本嵌入上保持7至19倍的TCO优势，在文本生成上保持1.7至2.9倍的TCO优势。这表明完全在CPU上部署轻量级Agentic AI解决方案是可行的。</div>
+</div>
+<div class="article">
+<h2><a href="https://huggingface.co/blog/falcon3" target="_blank" rel="noopener">欢迎来到 Falcon 3 开放模型家族！</a></h2>
+<div class="source">
+    <span>📰 Hugging Face - Blog</span>
+    <span>🕐 2024-12-17 08:00</span>
+    <span>🔗 <a href="https://huggingface.co/blog/falcon3" target="_blank" rel="noopener">原文</a></span>
+</div>
+<div class="content"># Falcon 3 开放模型系列简介
+
+Falcon3 是由阿布扎比技术创新研究院（TII）开发的参数低于100亿的仅解码器大型语言模型系列。该系列在性能和训练效率上实现突破，体现了推动开放基础模型发展的承诺。Falcon3 是此前版本的演进，重点提升科学、数学和代码能力。本次发布包含五个基础模型：Falcon3-1B-Base、Falcon3-3B-Base、Falcon3-Mamba-7B-Base、Falcon3-7B-Base 和 Falcon3-10B-Base。开发中引入多项关键创新，旨在提升性能并降低训练成本。</div>
+</div>
+<div class="article">
+<h2><a href="https://openai.com/index/o1-and-new-tools-for-developers" target="_blank" rel="noopener">OpenAI o1 与开发者新工具</a></h2>
+<div class="source">
+    <span>📰 OpenAI News</span>
+    <span>🕐 2024-12-17 08:00</span>
+    <span>🔗 <a href="https://openai.com/index/o1-and-new-tools-for-developers" target="_blank" rel="noopener">原文</a></span>
+</div>
+<div class="content">OpenAI 推出 o1 模型，改进 Realtime API，新增微调方法，为开发者带来更多更新。</div>
+</div>
+<div class="article">
 <h2><a href="https://simonwillison.net/2026/Nov/29/sqlite-utils/" target="_blank" rel="noopener">sqlite-utils 4.2.2</a></h2>
 <div class="source">
     <span>📰 Simon Willison&#x27;s Weblog</span>
