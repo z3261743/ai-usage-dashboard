@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+<title>AI 日报 — 2026-12-02</title>
+<style>/* 同上 serve_kb.py 的样式 */
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;background:#f5f5f5;color:#333;line-height:1.8;-webkit-text-size-adjust:100%}
+.container{max-width:720px;margin:0 auto;padding:16px}
+.header-bar{background:linear-gradient(135deg,#1a1a2e,#16213e);color:#fff;padding:16px 20px;display:flex;align-items:center;justify-content:space-between}
+.header-bar h1{font-size:1.2rem;font-weight:600}
+.header-bar .subtitle{font-size:.8rem;opacity:.7}
+.article{background:#fff;border-radius:12px;padding:24px 20px;box-shadow:0 1px 4px rgba(0,0,0,.06);margin:16px 0}
+.article h2{font-size:1.15rem;color:#1a1a2e;margin-bottom:8px}
+.article h2 a{color:#1a1a2e;text-decoration:none}
+.article .source{font-size:.8rem;color:#888;margin-bottom:12px;display:flex;gap:12px}
+.article img{max-width:100%;height:auto;border-radius:8px}
+.article p{margin:8px 0}
+.article a{color:#4a6cf7;word-break:break-all}
+.article pre{background:#1e1e2e;color:#cdd6f4;padding:16px;border-radius:8px;overflow-x:auto;font-size:.85rem;margin:12px 0}
+.article code{font-family:'SF Mono',Monaco,monospace;font-size:.9em}
+.article blockquote{border-left:3px solid #4a6cf7;padding:8px 16px;margin:12px 0;background:#f0f3ff;border-radius:0 8px 8px 0;color:#555}
+.index-link{display:inline-block;padding:10px 16px;background:#4a6cf7;color:#fff;border-radius:8px;text-decoration:none;font-size:.95rem;margin-bottom:16px}
+.day-heading{font-size:1.3rem;color:#1a1a2e;padding:16px 0 8px;border-bottom:2px solid #4a6cf7;margin-bottom:16px}
+</style>
+</head>
+<body>
+<div class="header-bar">
+    <div><h1>🤖 AI 日报</h1><div class="subtitle">2026-12-02</div></div>
+</div>
+<div class="container">
+    <a href="../" class="index-link">← 返回日报列表</a>
+    <div class="day-heading">📅 2026-12-02</div>
+    <div class="article">
+<h2><a href="https://simonwillison.net/2026/Dec/1/ty/" target="_blank" rel="noopener">ty 1.0</a></h2>
+<div class="source">
+    <span>📰 Simon Willison&#x27;s Weblog</span>
+    <span>🕐 2026-12-02 05:53</span>
+    <span>🔗 <a href="https://simonwillison.net/2026/Dec/1/ty/" target="_blank" rel="noopener">原文</a></span>
+</div>
+<div class="content">ty 1.0：Astral 为 Python 打造的快速类型检查器已达到 1.0 版本，现“推荐用于生产环境”。ty 已成为 OpenAI 默认且部署最广泛的类型检查器，覆盖数百万行关键 Python 代码。内部迁移至 ty 后，速度中位数提升 24 倍，峰值内存占用降低 73%。若同时安装 django-types 包，它还内置对 Django 的支持。来源：Hacker News。标签：django、python、openai、astral、ty。</div>
+</div>
+<div class="article">
+<h2><a href="https://simonwillison.net/2026/Dec/1/at-protocol-spaces/" target="_blank" rel="noopener">AT 协议：Spaces 公开测试版现已上线</a></h2>
+<div class="source">
+    <span>📰 Simon Willison&#x27;s Weblog</span>
+    <span>🕐 2026-12-02 04:48</span>
+    <span>🔗 <a href="https://simonwillison.net/2026/Dec/1/at-protocol-spaces/" target="_blank" rel="noopener">原文</a></span>
+</div>
+<div class="content">AT Protocol：Spaces 公开测试版现已上线。这是 Bluesky 所使用的开放协议标准和网络的重大新功能。此前，你在 AT Protocol 上发布的所有内容都是公开的（并在公共网络上广泛镜像）。这项新工作引入了一种私密和选择性共享数据的模型：Spaces 通过引入一种构建应用的方式，扩展了开放社交互联网，使任何人都能与任意人群共享数据，而非整个公共互联网。一个 space 可以像日记一样私密，也可以像数千甚至数百万人的社区一样庞大。你的数据继续存储在你自己的 PDS——个人数据服务器上，其中免费的 Bluesky 托管的 bsky.social 是目前最受欢迎的。在新模型下，你现在可以托管……</div>
+</div>
+<div class="article">
+<h2><a href="https://pytorch.org/blog/torchtlx/" target="_blank" rel="noopener">TorchTLX</a></h2>
+<div class="source">
+    <span>📰 Blog – PyTorch</span>
+    <span>🕐 2026-12-02 00:45</span>
+    <span>🔗 <a href="https://pytorch.org/blog/torchtlx/" target="_blank" rel="noopener">原文</a></span>
+</div>
+<div class="content">TL;DR TorchTLX 将架构特定的 TLX kernel 和更丰富的融合能力引入 TorchInductor，覆盖 NVIDIA（Hopper/Blackwell）和 AMD（Instinct MI300X/MI350X/MI450X）GPU。集成方面：TorchTLX 扩展了 TorchInductor 的 kernel 选择与融合能力，为在 torch.compile 中利用新 GPU 能力提供更快的路径；基准测试：所展示的基准显示，架构特定的 GEMM 和 attention 模板带来最高 1.2 倍加速，更丰富的融合带来最高 1.5 倍加速；可扩展性：可复用的模板与融合机制将优化扩展到各类工作负载，并加速下一代 GPU 的引入。为什么需要 TorchTLX 图 1：为什么需要 TorchTLX？要充分发挥现代 GPU 的性能，越来越需要架构特定的执行策略。TLX 让我们能够快速暴露……</div>
+</div>
+<div class="article">
+<h2><a href="https://openai.com/index/openai-aws-reinvent-2026" target="_blank" rel="noopener">OpenAI与AWS在re:Invent上扩大合作</a></h2>
+<div class="source">
+    <span>📰 OpenAI News</span>
+    <span>🕐 2026-12-02 00:30</span>
+    <span>🔗 <a href="https://openai.com/index/openai-aws-reinvent-2026" target="_blank" rel="noopener">原文</a></span>
+</div>
+<div class="content">OpenAI与AWS扩大合作，助力企业强化网络防御并推动AI落地生产。</div>
+</div>
+<div class="article">
+<h2><a href="https://newsletter.pragmaticengineer.com/p/inside-ramps-ai-transformation" target="_blank" rel="noopener">拉姆普的AI转型内幕</a></h2>
+<div class="source">
+    <span>📰 The Pragmatic Engineer</span>
+    <span>🕐 2026-12-02 00:17</span>
+    <span>🔗 <a href="https://newsletter.pragmaticengineer.com/p/inside-ramps-ai-transformation" target="_blank" rel="noopener">原文</a></span>
+</div>
+<div class="content">金融科技公司Ramp不仅自建了coding harness、model router、agentic runtime等AI基础设施软件，还开始将部分AI基础设施作为独立产品出售，如Ramp Router（模型路由）、Inspect（coding agent）和Glass（AI workspace）。作者前往纽约Ramp总部，与工程团队和领导层交流，总结出Ramp在短时间内成功全面投入AI的七项关键决策。</div>
+</div>
+<div class="article">
+<h2><a href="https://simonwillison.net/2026/Dec/1/josh-dunsterville/" target="_blank" rel="noopener">引用乔什·邓斯特维尔的话</a></h2>
+<div class="source">
+    <span>📰 Simon Willison&#x27;s Weblog</span>
+    <span>🕐 2026-12-02 00:10</span>
+    <span>🔗 <a href="https://simonwillison.net/2026/Dec/1/josh-dunsterville/" target="_blank" rel="noopener">原文</a></span>
+</div>
+<div class="content">Grok Build（前身为Cursor，注意不要与之前的Grok Build混淆，后者现为Grok Build终端）由SpaceXSI（前身为SpaceXAI，更早为xAI，即XAI Corp，X（前身为Twitter）的所有者，隶属X Corp）推出，隶属SpaceX——Josh Dunsterville回应“Cursor现更名为Grok Build”。标签：grok、ai、cursor</div>
+</div>
+<div class="article">
+<h2><a href="https://huggingface.co/blog/allenai/dr-tulu2" target="_blank" rel="noopener">推出DR Tulu 2：一个在多样化模拟环境中训练的开源深度研究智能体</a></h2>
+<div class="source">
+    <span>📰 Hugging Face - Blog</span>
+    <span>🕐 2026-12-01 23:56</span>
+    <span>🔗 <a href="https://huggingface.co/blog/allenai/dr-tulu2" target="_blank" rel="noopener">原文</a></span>
+</div>
+<div class="content"></div>
+</div>
+<div class="article">
+<h2><a href="https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra" target="_blank" rel="noopener">通过配置驾驭工程：VAKRA 给 CUGA 的启示</a></h2>
+<div class="source">
+    <span>📰 Hugging Face - Blog</span>
+    <span>🕐 2026-12-01 23:50</span>
+    <span>🔗 <a href="https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra" target="_blank" rel="noopener">原文</a></span>
+</div>
+<div class="content"></div>
+</div>
+<div class="article">
+<h2><a href="https://pytorch.org/blog/tlx-ops-bridging-kernel-research-and-real-world-performance/" target="_blank" rel="noopener">TLX.ops：连接内核研究与实际性能</a></h2>
+<div class="source">
+    <span>📰 Blog – PyTorch</span>
+    <span>🕐 2026-12-01 21:45</span>
+    <span>🔗 <a href="https://pytorch.org/blog/tlx-ops-bridging-kernel-research-and-real-world-performance/" target="_blank" rel="noopener">原文</a></span>
+</div>
+<div class="content">高性能 GPU kernel 很少能“一刀切”。其优化策略受 GPU 架构、张量形状及不断变化的真实工作负载需求影响。即便针对特定场景优化的 SOTA kernel，也难以在硬件与工作负载需求变化时保持通用性与性能。TLX.ops 弥合了这一差距，将面向特定架构的 SOTA TLX kernel 转化为可复用实现。其目录涵盖 GEMM（含低精度与分组变体）、attention、MoE、归一化及融合算子。TLX.ops 针对源自真实工作负载的形状列表，进行严格的正确性、性能与编译期验证。本文提供代表性 TLX.ops kernel 的详细第一性原理讲解，阐释……</div>
+</div>
+<div class="article">
+<h2><a href="https://simonwillison.net/2026/Dec/1/datasette/" target="_blank" rel="noopener">datasette 1.0a45</a></h2>
+<div class="source">
+    <span>📰 Simon Willison&#x27;s Weblog</span>
+    <span>🕐 2026-12-01 08:04</span>
+    <span>🔗 <a href="https://simonwillison.net/2026/Dec/1/datasette/" target="_blank" rel="noopener">原文</a></span>
+</div>
+<div class="content">发布：datasette 1.0a45 此 alpha 版本引入一项重要新功能：在表格和行页面上显示和编辑多对多关系。文档中有详细说明和截图，你也可以在新功能的 PR 中观看演示视频。以下是它在表格上的样子：标签：datasette</div>
+</div>
+    <div style="text-align:center;padding:24px;color:#aaa;font-size:.85rem">
+        由 Hermes Agent 自动生成 · AI 日报
+    </div>
+</div>
+</body>
+</html>
