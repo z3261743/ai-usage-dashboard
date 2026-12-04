@@ -33,6 +33,121 @@ body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;b
     <a href="../" class="index-link">← 返回日报列表</a>
     <div class="day-heading">📅 2026-12-04</div>
     <div class="article">
+<h2><a href="https://huggingface.co/blog/qwen4" target="_blank" rel="noopener">欢迎 Qwen 4：端侧前沿智能</a></h2>
+<div class="source">
+    <span>📰 Hugging Face - Blog</span>
+    <span>🕐 2026-12-04 08:00</span>
+    <span>🔗 <a href="https://huggingface.co/blog/qwen4" target="_blank" rel="noopener">原文</a></span>
+</div>
+<div class="content"># 欢迎 Qwen 4：端侧前沿智能
+
+阿里巴巴 Qwen 团队推出的 **Qwen4-35B-A3B** 已上线 Hugging Face！继 Qwen3.8-Flash-Next 的架构预览之后，**Qwen4-35B-A3B** 将 Qwen 的全新一代混合设计投入生产。它是一个原生多模态 Mixture-of-Experts (MoE) 模型，拥有 **约 35B 主参数、每 token 约 3.8B 激活参数**，以及 **约 20.5B Per-Layer N-gram Embedding (PLE) 参数**（总计约 56B）。它支持原生**文本、图像和视频**输入，具备 **1M token 上下文窗口**，并采用 **Apache-2.0** 许可。我们与 Qwen 团队合作，在 transformers、llama.cpp、Llama App、vLLM、SGLang、MLX、Inference Providers 和 Inference Endpoints 上实现了 day-0 支持。本文介绍其主要特性……</div>
+</div>
+<div class="article">
+<h2><a href="https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry/" target="_blank" rel="noopener">在Datasette中创建表格和数据录入（Datasette Advent第三天）</a></h2>
+<div class="source">
+    <span>📰 Simon Willison&#x27;s Weblog</span>
+    <span>🕐 2026-12-04 07:59</span>
+    <span>🔗 <a href="https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry/" target="_blank" rel="noopener">原文</a></span>
+</div>
+<div class="content">在Datasette中创建表和数据录入（Datasette Advent Day 3）今日视频涵盖在Datasette中创建表、插入和更新数据、修改表，以及设置foreign key和many-to-many关系。视频还介绍了为表设置“label column”的新功能（Datasette 1.0a47新增），这样当该表被包含在关系中时，Datasette知道使用哪些列来汇总它。视频中使用了uvx命令启动Datasette而无需先安装：uvx --pre datasette sightings.db --create --root。--pre获取最新的Datasette alpha版本，--create在sightings.db数据库不存在时创建它，--root选项在终端中提供一个URL用于以root身份登录，...</div>
+</div>
+<div class="article">
+<h2><a href="https://simonwillison.net/2026/Dec/3/datasette-graphql/" target="_blank" rel="noopener">datasette-graphql 3.1a0</a></h2>
+<div class="source">
+    <span>📰 Simon Willison&#x27;s Weblog</span>
+    <span>🕐 2026-12-04 03:04</span>
+    <span>🔗 <a href="https://simonwillison.net/2026/Dec/3/datasette-graphql/" target="_blank" rel="noopener">原文</a></span>
+</div>
+<div class="content">发布：datasette-graphql 3.1a0
+
+此版本为 Datasette GraphQL API 端点插件带来的主要特性包括：GraphQL 查询现在以已登录 actor 的身份运行，因此可在需要认证的实例和表上工作——无论 actor 是通过 cookie 还是 API token 登录。#97 将捆绑的 GraphiQL 从 1.5.1 升级到 4.1.2。#106 当 Datasette 使用 base_url 运行时（包括在 Datasette Lite 中），GraphiQL 现在会将查询发送到正确的端点。#106 现在要求 Datasette 1.0a47 或更高版本。让 GraphiQL 在 Datasette Lite 中工作很有价值，因为这意味着我现在可以链接到不同查询的实时演示，而无需运行专用服务器。README 中现在有多处指向这些演示的链接，例如这个。我不得不升级到 GraphiQL……</div>
+</div>
+<div class="article">
+<h2><a href="https://engineering.fb.com/2026/12/02/security/using-ai-to-expand-the-cryptanalytic-frontiers-of-aegis-128l/" target="_blank" rel="noopener">利用AI拓展AEGIS-128L的密码分析前沿</a></h2>
+<div class="source">
+    <span>📰 Engineering at Meta</span>
+    <span>🕐 2026-12-03 02:00</span>
+    <span>🔗 <a href="https://engineering.fb.com/2026/12/02/security/using-ai-to-expand-the-cryptanalytic-frontiers-of-aegis-128l/" target="_blank" rel="noopener">原文</a></span>
+</div>
+<div class="content">我们利用AI更精确地评估了AEGIS-128L（一种快速行业标准密码）的安全裕度。我们在两个方面超越了已发表的最佳密码分析结果：攻击深入密码的轮数超过先前工作，且所需数据量仅为其极小部分。关键洞察出奇简单：改变输入的位置比改变多少更重要。完整强度的密码仍然安全，无需停用。按照衡量密码安全裕度的标准做法，我们攻击了刻意减少扰乱轮数的弱化版本。完整密码经受住了考验，我们现在对其裕度有了更清晰的认识。我们构建了一个让AI模型相互交叉验证结果的框架……</div>
+</div>
+<div class="article">
+<h2><a href="https://huggingface.co/blog/agent-evals-on-the-hub" target="_blank" rel="noopener">完全在 Hub 上评估代理</a></h2>
+<div class="source">
+    <span>📰 Hugging Face - Blog</span>
+    <span>🕐 2026-11-28 08:00</span>
+    <span>🔗 <a href="https://huggingface.co/blog/agent-evals-on-the-hub" target="_blank" rel="noopener">原文</a></span>
+</div>
+<div class="content"># 在 Hub 上评估 agent：无需自有机器即可运行 benchmark
+
+**摘要：** Agent 现在可以完全在 Hugging Face Hub 上，基于贴近真实、长时间运行的 benchmark 进行评估。我们在 Google 的 Physical-Engineering's Last Exam（PLE）上评估了六个开放模型，从 Hy4 到 Inkling-2-Mini。从 sandboxing 到 traces 的所有环节都运行在 HF 的基础设施上。代码见此处。AI benchmark 不再只是一个 prompt 加一个答案。每个任务都是一个容器，承载着整个项目，有时内部还运行着多个应用。一个 harness 会驱动模型完成数十甚至数百次 tool call，而评分可能需要单独的容器外加一个 LLM judge。运行这一切通常需要一台装有 Docker 的工作站、若干 API key，以及一台必须保持唤醒一整天的笔记本电脑。本文……</div>
+</div>
+<div class="article">
+<h2><a href="https://huggingface.co/blog/eu-ai-act-for-oss-developers" target="_blank" rel="noopener">开源开发者指南：欧盟人工智能法案</a></h2>
+<div class="source">
+    <span>📰 Hugging Face - Blog</span>
+    <span>🕐 2024-12-02 08:00</span>
+    <span>🔗 <a href="https://huggingface.co/blog/eu-ai-act-for-oss-developers" target="_blank" rel="noopener">原文</a></span>
+</div>
+<div class="content"># 开源开发者EU AI Act指南 非法律建议。*欧盟AI Act作为全球首部人工智能综合立法已正式生效，将影响AI开发与使用方式——包括开源社区。若您是开源开发者，可能想知道这对项目意味着什么。本指南聚焦开源开发，拆解法规要点，清晰介绍立法并提供有助于准备合规的工具。* **_免责声明：本指南信息仅供参考，不构成任何形式的法律建议。_** > **TL;DR：** AI Act...</div>
+</div>
+<div class="article">
+<h2><a href="https://huggingface.co/blog/rearchitecting-uploads-and-downloads" target="_blank" rel="noopener">重构Hugging Face的上传与下载架构</a></h2>
+<div class="source">
+    <span>📰 Hugging Face - Blog</span>
+    <span>🕐 2024-11-26 08:00</span>
+    <span>🔗 <a href="https://huggingface.co/blog/rearchitecting-uploads-and-downloads" target="_blank" rel="noopener">原文</a></span>
+</div>
+<div class="content"># 重构Hugging Face的上传与下载
+
+作为Hugging Face Xet团队改进Hub存储后端工作的一部分，我们分析了24小时内的上传请求以理解访问模式。2024年10月11日的数据显示：来自88个国家的820万次上传请求，传输数据量达130.8 TB。目前上传数据存储在`us-east-1`的S3桶中，并通过S3 Transfer Acceleration优化。下载则通过AWS Cloudfront作为CDN进行缓存和分发，其400多个边缘节点提供全球覆盖和低延迟传输。然而，与大多数CDN一样，Cloudfront针对网页内容进行了优化，对大文件传输存在局限。</div>
+</div>
+<div class="article">
+<h2><a href="https://huggingface.co/blog/smolvlm" target="_blank" rel="noopener">SmolVLM——小巧却强大的视觉语言模型</a></h2>
+<div class="source">
+    <span>📰 Hugging Face - Blog</span>
+    <span>🕐 2024-11-26 08:00</span>
+    <span>🔗 <a href="https://huggingface.co/blog/smolvlm" target="_blank" rel="noopener">原文</a></span>
+</div>
+<div class="content">## 摘要
+
+本文介绍SmolVLM，一个2B参数的视觉语言模型（VLM），在其内存占用方面达到SOTA水平。SmolVLM具有体积小、速度快、内存高效且完全开源的特点。所有模型checkpoint、VLM数据集、训练配方和工具均以Apache 2.0许可证发布。
+
+## 什么是SmolVLM？
+
+今年多模态AI蓬勃发展，涌现出众多大型视觉语言模型。发展趋势最初是扩大计算规模，随后通过大型模型生成合成数据来扩大数据多样性，而近期则转向缩小模型规模以提升效率。小型开源模型支持在浏览器或边缘设备上本地部署，降低推理成本，并支持用户定制。代表性模型包括PaliGemma 3B、moondream2和Qwen2VL。本文中，我们将介绍……</div>
+</div>
+<div class="article">
+<h2><a href="https://huggingface.co/blog/designing-positional-encoding" target="_blank" rel="noopener">你本可以设计出最先进的位置编码</a></h2>
+<div class="source">
+    <span>📰 Hugging Face - Blog</span>
+    <span>🕐 2024-11-25 08:00</span>
+    <span>🔗 <a href="https://huggingface.co/blog/designing-positional-encoding" target="_blank" rel="noopener">原文</a></span>
+</div>
+<div class="content">> **Gall定律**  
+> 一个能正常运行的复杂系统，总是从能正常运行的简单系统演化而来。  
+> ——约翰·高尔
+
+本文逐步介绍Transformer模型中最先进位置编码的发现过程。我们通过迭代改进位置编码方法，最终得到**旋转位置编码（RoPE）**，它被用于最新LLama 3.2版本及大多数现代Transformer。本文尽量降低所需数学知识门槛，但读者仍需具备基础线性代数、三角学及对self attention的理解。
+
+## 问题陈述
+
+> 观其伴，知其义。  
+> ——约翰·鲁珀特·弗斯
+
+与所有问题一样，最好先**准确**理解……</div>
+</div>
+<div class="article">
+<h2><a href="https://openai.com/index/advancing-red-teaming-with-people-and-ai" target="_blank" rel="noopener">推进红队测试：人与AI的结合</a></h2>
+<div class="source">
+    <span>📰 OpenAI News</span>
+    <span>🕐 2024-11-21 18:30</span>
+    <span>🔗 <a href="https://openai.com/index/advancing-red-teaming-with-people-and-ai" target="_blank" rel="noopener">原文</a></span>
+</div>
+<div class="content">推进红队测试：人与AI的结合</div>
+</div>
+<div class="article">
 <h2><a href="https://pytorch.org/blog/from-models-to-moments-what-developers-built-during-executorch-hackathon/" target="_blank" rel="noopener">从模型到瞬间：开发者在 ExecuTorch 黑客松中构建了什么</a></h2>
 <div class="source">
     <span>📰 Blog – PyTorch</span>
