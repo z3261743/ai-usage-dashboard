@@ -33,6 +33,48 @@ body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;b
     <a href="../" class="index-link">← 返回日报列表</a>
     <div class="day-heading">📅 2026-12-08</div>
     <div class="article">
+<h2><a href="https://huggingface.co/blog/ssh-post-quantum" target="_blank" rel="noopener">Hub上的后量子SSH</a></h2>
+<div class="source">
+    <span>📰 Hugging Face - Blog</span>
+    <span>🕐 2026-12-08 08:00</span>
+    <span>🔗 <a href="https://huggingface.co/blog/ssh-post-quantum" target="_blank" rel="noopener">原文</a></span>
+</div>
+<div class="content"># Hub 上的后量子 SSH
+
+**2026 年 12 月 9 日（星期三）09:00 UTC**，我们将轮换 `hf.co`（Git over SSH）、`ssh.hf.space`（Spaces）和 `ssh.hf.jobs`（Jobs）的 SSH 主机密钥。每组新密钥均包含一个后量子主机密钥。你也可选择在账户中使用后量子 SSH 密钥。
+
+## 受影响对象
+
+若你通过 SSH 连接 Hub（本机或 CI 中），则受影响：
+
+- 使用 Git：在仓库中运行 `git remote -v`。若远程地址以 `git@hf.co:` 开头，请继续阅读；若以 `https://huggingface.co/` 开头，则无变化；
+- 使用 `ssh` 或 `hf spaces ssh`、`hf jobs ssh` 连接 Space 或 Job。
+
+Token 和 HTTPS 访问不受影响。
+
+## 变更内容
+
+2026 年 12 月 9 日 09:00 UTC：`hf.co`、`ssh.hf.space` 和 `ssh.hf.jobs` 的主机密钥……</div>
+</div>
+<div class="article">
+<h2><a href="https://simonwillison.net/2026/Dec/7/llm/" target="_blank" rel="noopener">具有推理功能、OpenAI 端点并与 Datasette 集成的 LLM CLI 工具（Datasette 降临节日历第 7 天）</a></h2>
+<div class="source">
+    <span>📰 Simon Willison&#x27;s Weblog</span>
+    <span>🕐 2026-12-08 07:57</span>
+    <span>🔗 <a href="https://simonwillison.net/2026/Dec/7/llm/" target="_blank" rel="noopener">原文</a></span>
+</div>
+<div class="content">LLM CLI工具具备推理功能、OpenAI端点，并与Datasette集成（Datasette Advent Day 7）。我将advent calendar系列的范围扩展到更广泛的Datasette生态系统中的其他项目，因此今天的视频聚焦于LLM。我演示了LLM今年推出的两大功能，均来自8月的LLM 0.32版本。第一个是推理支持：LLM现在可以将模型的推理token以灰色文本显示在标准错误输出中，这些内容也会被记录并通过Python API提供。第二个是llm openai endpoint命令，可用于在单条命令中针对任何兼容OpenAI的API端点运行提示。借助uvx，你甚至无需预先安装LLM。以下是我在视频中使用的命令，用于让Qwen 4……</div>
+</div>
+<div class="article">
+<h2><a href="https://simonwillison.net/2026/Dec/7/datasette-llm-2/" target="_blank" rel="noopener">datasette-llm 0.3a0</a></h2>
+<div class="source">
+    <span>📰 Simon Willison&#x27;s Weblog</span>
+    <span>🕐 2026-12-07 15:03</span>
+    <span>🔗 <a href="https://simonwillison.net/2026/Dec/7/datasette-llm-2/" target="_blank" rel="noopener">原文</a></span>
+</div>
+<div class="content">发布：datasette-llm 0.3a0 拥有新 manage-llm-models 权限的用户可在 /-/llm 为每种用途选择默认模型，并设置允许或禁止的模型。datasette.yaml 中的设置优先。更改存储在 Datasette 内部数据库中，页面显示谁更改了什么的历史记录。#14 今天的 advent calendar 视频在 4m26s 处包含此功能演示。效果如下：标签：llm、datasette</div>
+</div>
+<div class="article">
 <h2><a href="https://simonwillison.net/2026/Dec/7/transcribe-2/" target="_blank" rel="noopener">一个通过 Cohere Transcribe 2 运行实时转录的 Web 应用</a></h2>
 <div class="source">
     <span>📰 Simon Willison&#x27;s Weblog</span>
