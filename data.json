@@ -1,15 +1,15 @@
 {
   "generated_at": "2026-12-09",
   "summary": {
-    "total_cost_7d": 0.0791,
-    "total_cost_30d": 0.6099,
-    "avg_daily_cost_7d": 0.0113,
-    "avg_daily_input_tokens": 58277,
-    "avg_daily_output_tokens": 11231
+    "total_cost_7d": 0.0915,
+    "total_cost_30d": 0.6223,
+    "avg_daily_cost_7d": 0.0131,
+    "avg_daily_input_tokens": 67666,
+    "avg_daily_output_tokens": 12835
   },
   "deepseek_balance": {
-    "cny": 18.39,
-    "usd": 0.0
+    "usd": 0.0,
+    "cny": 18.19
   },
   "pricing": {
     "deepseek-v4-flash": {
@@ -36,29 +36,29 @@
   "daily": [
     {
       "date": "2026-10-10",
-      "sessions": 8,
-      "messages": 57,
-      "tool_calls": 24,
-      "input_tokens": 50515,
-      "output_tokens": 10294,
+      "sessions": 3,
+      "messages": 28,
+      "tool_calls": 13,
+      "input_tokens": 25277,
+      "output_tokens": 3172,
       "reasoning_tokens": 0,
-      "cache_read": 289664,
+      "cache_read": 146944,
       "cache_write": 0,
-      "computed_cost": 0.00995442,
+      "computed_cost": 0.004426940000000001,
       "estimated_cost_usd": 0.0,
       "actual_cost_usd": 0.0,
       "models": {
         "deepseek-v4-flash": {
-          "input_tokens": 50515,
-          "output_tokens": 10294,
-          "cost": 0.00995442,
-          "sessions": 8
+          "input_tokens": 25277,
+          "output_tokens": 3172,
+          "cost": 0.004426940000000001,
+          "sessions": 3
         }
       },
       "sources": {
         "cron": {
-          "sessions": 8,
-          "cost": 0.00995442
+          "sessions": 3,
+          "cost": 0.004426940000000001
         }
       }
     },
@@ -1716,29 +1716,29 @@
     },
     {
       "date": "2026-12-09",
-      "sessions": 1,
-      "messages": 0,
-      "tool_calls": 0,
-      "input_tokens": 4847,
-      "output_tokens": 314,
+      "sessions": 6,
+      "messages": 66,
+      "tool_calls": 29,
+      "input_tokens": 70570,
+      "output_tokens": 11542,
       "reasoning_tokens": 0,
-      "cache_read": 4608,
+      "cache_read": 368128,
       "cache_write": 0,
-      "computed_cost": 0.0007665,
+      "computed_cost": 0.01311156,
       "estimated_cost_usd": 0.0,
       "actual_cost_usd": 0.0,
       "models": {
         "deepseek-v4-flash": {
-          "input_tokens": 4847,
-          "output_tokens": 314,
-          "cost": 0.0007665,
-          "sessions": 1
+          "input_tokens": 70570,
+          "output_tokens": 11542,
+          "cost": 0.01311156,
+          "sessions": 6
         }
       },
       "sources": {
         "cron": {
-          "sessions": 1,
-          "cost": 0.0007665
+          "sessions": 6,
+          "cost": 0.01311156
         }
       }
     }
