@@ -33,6 +33,107 @@ body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;b
     <a href="../" class="index-link">← 返回日报列表</a>
     <div class="day-heading">📅 2026-12-11</div>
     <div class="article">
+<h2><a href="https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/" target="_blank" rel="noopener">orjson 中未修补的严重漏洞</a></h2>
+<div class="source">
+    <span>📰 Simon Willison&#x27;s Weblog</span>
+    <span>🕐 2026-12-11 16:30</span>
+    <span>🔗 <a href="https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/" target="_blank" rel="noopener">原文</a></span>
+</div>
+<div class="content">orjson 存在未修补的严重漏洞。Trail of Bits 在 orjson 这个 Python/C JSON 解析库中发现了严重漏洞，但未能促使维护者发布修补版本。如果你使用该库处理来自不可信来源的 JSON（这是该库非常常见的用例），应立即采取行动。完全移除它或切换到新的 meteorjson fork 是两个不错的选择。你还应检查所使用的软件或库是否依赖 orjson。据 gitranks 统计，它是 PyPI 上第 155 个最受欢迎的包，月下载量达 2.27 亿次。依赖它的项目包括 vLLM、AutoGPT、Streamlit、DSPy 等。标签：json、python、security</div>
+</div>
+<div class="article">
+<h2><a href="https://huggingface.co/blog/hf-s3ream" target="_blank" rel="noopener">从Amazon S3到Hugging Face Buckets的PB级流式复制</a></h2>
+<div class="source">
+    <span>📰 Hugging Face - Blog</span>
+    <span>🕐 2026-12-11 08:00</span>
+    <span>🔗 <a href="https://huggingface.co/blog/hf-s3ream" target="_blank" rel="noopener">原文</a></span>
+</div>
+<div class="content"># 从 Amazon S3 到 Hugging Face Buckets 的 PB 级流式复制
+
+今天我们推出 hf-s3ream，这是一款可将数据从 AWS S3 bucket 复制到 Hugging Face Storage Bucket 的工具。你可以从终端或网页启动它。复制过程运行在 HF Jobs 上，按分钟计费。多个 job 分担工作，因此数据可在云间快速迁移，且不经过你的笔记本电脑或网络。hf-s3ream 专为大型数据集构建：数 TB 规模、数十万个文件。它是开源的，也是我们建议合作伙伴从 S3 引入大型数据集时使用的工具。要从终端使用它，请将其安装为 `hf` CLI 的扩展，然后启动复制：
+
+```bash
+# 如果你还没有 hf CLI（版本 2.4 或更高）：
+curl -LsSf https://hf.co/cli/install.sh...
+```</div>
+</div>
+<div class="article">
+<h2><a href="https://simonwillison.net/2026/Dec/10/sqlite-utils-migrations/" target="_blank" rel="noopener">sqlite-utils 迁移：可重复地对 SQLite 数据库应用模式变更（Advent 第 10 天）</a></h2>
+<div class="source">
+    <span>📰 Simon Willison&#x27;s Weblog</span>
+    <span>🕐 2026-12-11 07:29</span>
+    <span>🔗 <a href="https://simonwillison.net/2026/Dec/10/sqlite-utils-migrations/" target="_blank" rel="noopener">原文</a></span>
+</div>
+<div class="content">sqlite-utils 迁移功能，用于可重复地对 SQLite 数据库应用 schema 变更（Advent 第 10 天）。我于 7 月在 sqlite-utils 4 版本中加入了数据库迁移功能，今天又将其扩展，在 4.3 版本中新增了用于创建新迁移的 CLI 命令。今天的视频展示了如何使用该 CLI 工具创建和修改表，并将这些变更记录在 migrations.py 文件中，之后可将该文件应用到同一数据库的其他副本上。相关文档见此。标签：schema-migrations、sqlite、sqlite-utils</div>
+</div>
+<div class="article">
+<h2><a href="https://simonwillison.net/2026/Dec/10/sqlite-utils/" target="_blank" rel="noopener">sqlite-utils 4.3</a></h2>
+<div class="source">
+    <span>📰 Simon Willison&#x27;s Weblog</span>
+    <span>🕐 2026-12-11 07:17</span>
+    <span>🔗 <a href="https://simonwillison.net/2026/Dec/10/sqlite-utils/" target="_blank" rel="noopener">原文</a></span>
+</div>
+<div class="content">Release: sqlite-utils 4.3 本月，录制关于 sqlite-utils 迁移的 advent calendar 视频启发我新增了一项功能：现在可以使用 CLI 创建和更新迁移文件。示例如下：sqlite-utils create-table creatures.db creatures id integer name text --pk id -R sqlite-utils add-column creatures.db creatures weight float --record -R 是 --record 的简写，在两种情况下都表示不将指定变更应用到数据库，而是写入 migrations.py 文件。构建该文件后，可以这样将迁移应用到数据库：sqlite-utils migrate creatures.db 标签：sqlite-utils、schema-migrations、sqlite</div>
+</div>
+<div class="article">
+<h2><a href="https://pytorch.org/blog/pytorch-profiler-integration-with-spyre/" target="_blank" rel="noopener">PyTorch Profiler与Spyre集成</a></h2>
+<div class="source">
+    <span>📰 Blog – PyTorch</span>
+    <span>🕐 2026-12-10 21:50</span>
+    <span>🔗 <a href="https://pytorch.org/blog/pytorch-profiler-integration-with-spyre/" target="_blank" rel="noopener">原文</a></span>
+</div>
+<div class="content">简而言之，此前PyTorch Profiler要支持加速器性能分析，需加速器后端将特定于后端的性能分析代码提交至PyTorch Kineto。借助新的REGISTER_PRIVATEUSE1_PROFILER宏，任何树外后端只需7行代码即可注册Kineto profiler，从而将加速器特定代码移出PyTorch依赖树，并使加速器开发与Kineto解耦。Spyre是首个实现并使用该宏的数据流加速器，现在我们能用与CUDA相同的torch.profiler.profile()调用来分析Spyre模型。PyTorch Profiler（torch.profiler）是PyTorch内置工具，用于分析模型实际的时间和内存开销。训练或推理代码被包裹在torch.profiler.profile()上下文中……</div>
+</div>
+<div class="article">
+<h2><a href="https://openai.com/policies/au-privacy-information" target="_blank" rel="noopener">澳大利亚用户的附加隐私信息</a></h2>
+<div class="source">
+    <span>📰 OpenAI News</span>
+    <span>🕐 2026-12-10 20:00</span>
+    <span>🔗 <a href="https://openai.com/policies/au-privacy-information" target="_blank" rel="noopener">原文</a></span>
+</div>
+<div class="content">了解OpenAI的计算机程序可能使用哪些个人信息来管理账户并为澳大利亚用户个性化服务。</div>
+</div>
+<div class="article">
+<h2><a href="https://openai.com/index/reconstructing-molecular-structures-with-ai" target="_blank" rel="noopener">用AI重建分子结构</a></h2>
+<div class="source">
+    <span>📰 OpenAI News</span>
+    <span>🕐 2026-12-10 16:00</span>
+    <span>🔗 <a href="https://openai.com/index/reconstructing-molecular-structures-with-ai" target="_blank" rel="noopener">原文</a></span>
+</div>
+<div class="content">OpenAI与Ligo Biosciences构建了CryoAnalysisBench，用于在100项cryo-EM任务上测试AI。GPT-6.2 Astra在一些较简单的分子结构上达到了专家水平的结果。</div>
+</div>
+<div class="article">
+<h2><a href="https://huggingface.co/blog/phonon-15-languages" target="_blank" rel="noopener">声子TTS现已支持15种语言</a></h2>
+<div class="source">
+    <span>📰 Hugging Face - Blog</span>
+    <span>🕐 2026-12-10 08:00</span>
+    <span>🔗 <a href="https://huggingface.co/blog/phonon-15-languages" target="_blank" rel="noopener">原文</a></span>
+</div>
+<div class="content">Phonon TTS现支持15种语言。今年10月，我们发布了Phonon——一款可在本地设备运行的小型TTS模型。此后，Phonon模型在Hugging Face上的下载量突破百万，社区反馈积极。今天我们新增十种语言：阿拉伯语、荷兰语、芬兰语、印地语、意大利语、日语、韩语、挪威语、波兰语和瑞典语。加上英语、法语、德语、西班牙语和葡萄牙语，共15种。在盲测中，母语听者在所有可测试语言中均更偏好Phonon，而非我们对比的开源本地模型。在自然度和表现力方面，我们对比了……</div>
+</div>
+<div class="article">
+<h2><a href="https://huggingface.co/blog/color-speech" target="_blank" rel="noopener">利用开放模型加速Color的测试版开发</a></h2>
+<div class="source">
+    <span>📰 Hugging Face - Blog</span>
+    <span>🕐 2026-12-10 08:00</span>
+    <span>🔗 <a href="https://huggingface.co/blog/color-speech" target="_blank" rel="noopener">原文</a></span>
+</div>
+<div class="content"># 利用开放模型加速Color的beta开发
+
+Color与她的日历、提醒和日常任务
+
+今天是周三，你妈妈的生日就在周六。想象一下，一个亲近的人提前足够早地提醒你，并预订了她最喜欢的那家餐厅靠窗的位子——这一切在你开口之前就已完成。这就是Color所做的。随后，她把自己的主动行动分享给你，你回应道：“嗯，晚餐听起来不错……你能顺便查一下我妹妹什么时候到吗？”如果Color只在你说了“不错”之后的停顿处才作出回应，那她就错过了你话中的重点。人类的口语对话是嘈杂的、突发性的、漫无边际的。一个真正有用且有同理心的助手应当关注整句话，并……</div>
+</div>
+<div class="article">
+<h2><a href="https://huggingface.co/blog/evaleval-eu-ai-office" target="_blank" rel="noopener">面向欧盟人工智能办公室有害操纵评估的开放标准化报告</a></h2>
+<div class="source">
+    <span>📰 Hugging Face - Blog</span>
+    <span>🕐 2026-12-10 08:00</span>
+    <span>🔗 <a href="https://huggingface.co/blog/evaleval-eu-ai-office" target="_blank" rel="noopener">原文</a></span>
+</div>
+<div class="content">2026年12月9日，欧盟委员会发布了《评估AI模型的有害操纵行为》，评估人员来自CeSIA、Apart Research、Transluce、Equistamp、Prolific、FAR.AI和普林斯顿大学，由欧洲AI办公室委托。报告中最初十六项评估的结果和运行细节现已按Every Eval Ever（EEE）schema共享，并可在Evaluation Cards上访问，研究人员、从业者和政策分析师可查看每项评估的设置方式，并结合其他已报告的运行探索发现。</div>
+</div>
+<div class="article">
 <h2><a href="https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models" target="_blank" rel="noopener">Nemotron 模型背后的开放数据</a></h2>
 <div class="source">
     <span>📰 Hugging Face - Blog</span>
