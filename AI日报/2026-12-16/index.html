@@ -33,6 +33,96 @@ body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;b
     <a href="../" class="index-link">← 返回日报列表</a>
     <div class="day-heading">📅 2026-12-16</div>
     <div class="article">
+<h2><a href="https://simonwillison.net/2026/Dec/16/datasette/" target="_blank" rel="noopener">datasette 1.0a49</a></h2>
+<div class="source">
+    <span>📰 Simon Willison&#x27;s Weblog</span>
+    <span>🕐 2026-12-16 13:30</span>
+    <span>🔗 <a href="https://simonwillison.net/2026/Dec/16/datasette/" target="_blank" rel="noopener">原文</a></span>
+</div>
+<div class="content">发布：datasette 1.0a49。几天前的 advent 视频中，我已介绍过本次发布的最大特性：column extraction，允许你从表中选择一列或多列，将其提取到另一张表中，并通过外键引用。本次发布还包含新的 API explorer（可在此试用），以及改进的权限检查跟踪与调试系统。Datasette 会记录最近执行的 200 次权限检查，因此拥有 permissions-debug 权限的用户可以调试权限策略。该界面此前相当嘈杂，因为一个页面可能仅为了判断用户是否应看到可见的“edit”按钮就执行数十次权限检查。Datasette 核心现在会将权限检查标记为“used”……</div>
+</div>
+<div class="article">
+<h2><a href="https://openai.com/business/customer-stories/deutsche-telekom-iaw" target="_blank" rel="noopener">德国电信如何将对话转化为连接</a></h2>
+<div class="source">
+    <span>📰 OpenAI News</span>
+    <span>🕐 2026-12-16 08:00</span>
+    <span>🔗 <a href="https://openai.com/business/customer-stories/deutsche-telekom-iaw" target="_blank" rel="noopener">原文</a></span>
+</div>
+<div class="content">了解 Deutsche Telekom 如何利用 OpenAI 模型和 Codex 将实时 AI 翻译融入电话通话，打破语言障碍并加速创新。</div>
+</div>
+<div class="article">
+<h2><a href="https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/" target="_blank" rel="noopener">将 Fly Sprites 用作 Datasette Agent 的沙箱化代码执行环境（Advent 第 15 天）</a></h2>
+<div class="source">
+    <span>📰 Simon Willison&#x27;s Weblog</span>
+    <span>🕐 2026-12-16 07:54</span>
+    <span>🔗 <a href="https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/" target="_blank" rel="noopener">原文</a></span>
+</div>
+<div class="content">Fly.io 今日发布 Sprites 2.0，这是其 Sprites 沙箱产品的升级版。作者一直在为 Datasette Agent 寻找沙箱化代码执行方案，以支持导入任意数据、执行无法用 SQL 表达的数据清理操作等场景。今日视频演示了全新的 datasette-agent-sandbox-sprites 插件，这是作者计划中的通用 datasette-agent-sandbox 抽象层的首个后端。声明：Fly.io 曾赞助作者工作，但作者对 Sprites 的热情是独立的，本视频未获报酬，作者不制作赞助内容。</div>
+</div>
+<div class="article">
+<h2><a href="https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites/" target="_blank" rel="noopener">datasette-agent-sandbox-sprites 0.1a0</a></h2>
+<div class="source">
+    <span>📰 Simon Willison&#x27;s Weblog</span>
+    <span>🕐 2026-12-16 06:58</span>
+    <span>🔗 <a href="https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites/" target="_blank" rel="noopener">原文</a></span>
+</div>
+<div class="content">发布：datasette-agent-sandbox-sprites 0.1a0。这是 Datasette Agent 的新插件，可让 agent 会话在由 Fly 全新 Sprites 2.0 驱动的沙箱中执行代码。详情请见今日的视频演示。标签：datasette-agent、datasette、fly、sandboxing。</div>
+</div>
+<div class="article">
+<h2><a href="https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox/" target="_blank" rel="noopener">datasette-agent-sandbox 0.1a0</a></h2>
+<div class="source">
+    <span>📰 Simon Willison&#x27;s Weblog</span>
+    <span>🕐 2026-12-16 06:50</span>
+    <span>🔗 <a href="https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox/" target="_blank" rel="noopener">原文</a></span>
+</div>
+<div class="content">发布：datasette-agent-sandbox 0.1a0。这是一个底层抽象，目前仅为 datasette-agent-sandbox-sprites 提供支持。标签：datasette-agent、sandboxing、datasette。</div>
+</div>
+<div class="article">
+<h2><a href="https://simonwillison.net/2026/Dec/15/datasette-secrets/" target="_blank" rel="noopener">datasette-secrets 0.3a1</a></h2>
+<div class="source">
+    <span>📰 Simon Willison&#x27;s Weblog</span>
+    <span>🕐 2026-12-16 06:27</span>
+    <span>🔗 <a href="https://simonwillison.net/2026/Dec/15/datasette-secrets/" target="_blank" rel="noopener">原文</a></span>
+</div>
+<div class="content">发布：datasette-secrets 0.3a1 该插件允许你在 Datasette 实例中直接管理密钥（API key 等），将其以加密形式存储于 internal.db 数据库。新版本修复了一个小 bug 并升级了 UI。标签：datasette</div>
+</div>
+<div class="article">
+<h2><a href="https://martinfowler.com/fragments/2026-12-15.html" target="_blank" rel="noopener">片段：12月15日</a></h2>
+<div class="source">
+    <span>📰 Martin Fowler</span>
+    <span>🕐 2026-12-15 22:29</span>
+    <span>🔗 <a href="https://martinfowler.com/fragments/2026-12-15.html" target="_blank" rel="noopener">原文</a></span>
+</div>
+<div class="content">上周，我们在印度瑞诗凯诗举办了另一场Thoughtworks软件开发未来静修会。我很高兴能在印度参加这样的活动，因为此前我很少听到印度视角下关于agentic engineering兴起的看法。印度是企业软件开发的重要中心，因此他们的观点至关重要。与往常一样，我只能参加部分开放空间会议，以下是我对讨论内容的一些记录。会议遵循Chatham House Rule，因此我不会注明任何发言者（但如果你希望被注明，请告知我）。❄ ❄ 我们谈论agents的强大能力，但迄今为止大家看到了怎样的ROI？会上分享了几个从非结构化数据中收集信息的案例——例如Bayer正在收集……</div>
+</div>
+<div class="article">
+<h2><a href="https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/" target="_blank" rel="noopener">从6000万次AI交互中学到的3件事</a></h2>
+<div class="source">
+    <span>📰 AI</span>
+    <span>🕐 2026-12-15 22:00</span>
+    <span>🔗 <a href="https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/" target="_blank" rel="noopener">原文</a></span>
+</div>
+<div class="content">AI现已涉及近五分之四的职业，但十分之九的对话发生在工作之外。以下是ATLAS最新数据揭示的其他发现。</div>
+</div>
+<div class="article">
+<h2><a href="https://openai.com/business/customer-stories/meesho-code-review-codex" target="_blank" rel="noopener">Meesho如何让AI清理低风险拉取请求</a></h2>
+<div class="source">
+    <span>📰 OpenAI News</span>
+    <span>🕐 2026-12-15 16:00</span>
+    <span>🔗 <a href="https://openai.com/business/customer-stories/meesho-code-review-codex" target="_blank" rel="noopener">原文</a></span>
+</div>
+<div class="content">Meesho 的代码审查系统基于 GPT‑6.1 Sol 和 Codex SDK 构建，用于检查已确认的 bug，并将风险较高的变更标记出来交由人工审查。</div>
+</div>
+<div class="article">
+<h2><a href="https://openai.com/index/enterprise-ai-in-2027" target="_blank" rel="noopener">AI应用正在加速，企业间的差距也在扩大。</a></h2>
+<div class="source">
+    <span>📰 OpenAI News</span>
+    <span>🕐 2026-12-15 14:00</span>
+    <span>🔗 <a href="https://openai.com/index/enterprise-ai-in-2027" target="_blank" rel="noopener">原文</a></span>
+</div>
+<div class="content">2026年，企业AI使用量增长逾一倍，agents在各行业广泛普及。了解前沿企业如何运用AI，以及如何为2027年的agentic企业做好准备。</div>
+</div>
+<div class="article">
 <h2><a href="https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model" target="_blank" rel="noopener">NVIDIA Kumo-Labs 表格语言预测模型为 LLM 带来表格上下文学习</a></h2>
 <div class="source">
     <span>📰 Hugging Face - Blog</span>
