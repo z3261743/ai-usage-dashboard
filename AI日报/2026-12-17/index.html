@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+<title>AI 日报 — 2026-12-17</title>
+<style>/* 同上 serve_kb.py 的样式 */
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;background:#f5f5f5;color:#333;line-height:1.8;-webkit-text-size-adjust:100%}
+.container{max-width:720px;margin:0 auto;padding:16px}
+.header-bar{background:linear-gradient(135deg,#1a1a2e,#16213e);color:#fff;padding:16px 20px;display:flex;align-items:center;justify-content:space-between}
+.header-bar h1{font-size:1.2rem;font-weight:600}
+.header-bar .subtitle{font-size:.8rem;opacity:.7}
+.article{background:#fff;border-radius:12px;padding:24px 20px;box-shadow:0 1px 4px rgba(0,0,0,.06);margin:16px 0}
+.article h2{font-size:1.15rem;color:#1a1a2e;margin-bottom:8px}
+.article h2 a{color:#1a1a2e;text-decoration:none}
+.article .source{font-size:.8rem;color:#888;margin-bottom:12px;display:flex;gap:12px}
+.article img{max-width:100%;height:auto;border-radius:8px}
+.article p{margin:8px 0}
+.article a{color:#4a6cf7;word-break:break-all}
+.article pre{background:#1e1e2e;color:#cdd6f4;padding:16px;border-radius:8px;overflow-x:auto;font-size:.85rem;margin:12px 0}
+.article code{font-family:'SF Mono',Monaco,monospace;font-size:.9em}
+.article blockquote{border-left:3px solid #4a6cf7;padding:8px 16px;margin:12px 0;background:#f0f3ff;border-radius:0 8px 8px 0;color:#555}
+.index-link{display:inline-block;padding:10px 16px;background:#4a6cf7;color:#fff;border-radius:8px;text-decoration:none;font-size:.95rem;margin-bottom:16px}
+.day-heading{font-size:1.3rem;color:#1a1a2e;padding:16px 0 8px;border-bottom:2px solid #4a6cf7;margin-bottom:16px}
+</style>
+</head>
+<body>
+<div class="header-bar">
+    <div><h1>🤖 AI 日报</h1><div class="subtitle">2026-12-17</div></div>
+</div>
+<div class="container">
+    <a href="../" class="index-link">← 返回日报列表</a>
+    <div class="day-heading">📅 2026-12-17</div>
+    <div class="article">
+<h2><a href="https://simonwillison.net/2026/Dec/16/xkcd-3338-internet-friends/" target="_blank" rel="noopener">xkcd 3338：网友</a></h2>
+<div class="source">
+    <span>📰 Simon Willison&#x27;s Weblog</span>
+    <span>🕐 2026-12-17 06:17</span>
+    <span>🔗 <a href="https://simonwillison.net/2026/Dec/16/xkcd-3338-internet-friends/" target="_blank" rel="noopener">原文</a></span>
+</div>
+<div class="content">xkcd 3338：网络朋友 今天的 xkcd 很精彩，值得花些时间细读（篇幅较长）。来自 Lobste.rs 标签：internet-history、xkcd、ai、generative-ai、llms</div>
+</div>
+<div class="article">
+<h2><a href="https://pytorch.org/blog/performant-profiling-mapping-cuda-graph-kernels-to-fully-qualified-pytorch-layer-names/" target="_blank" rel="noopener">高性能性能分析：将 CUDA Graph 内核映射到完全限定的 PyTorch 层名称</a></h2>
+<div class="source">
+    <span>📰 Blog – PyTorch</span>
+    <span>🕐 2026-12-17 02:50</span>
+    <span>🔗 <a href="https://pytorch.org/blog/performant-profiling-mapping-cuda-graph-kernels-to-fully-qualified-pytorch-layer-names/" target="_blank" rel="noopener">原文</a></span>
+</div>
+<div class="content">在调优 SGLang、TensorRT-LLM 或 vLLM 的性能时，profiler trace 中往往充满各种 kernel，却无法看出它们分别来自哪个 PyTorch 层，导致难以将性能热点追溯到其定义。本文介绍一项新的 PyTorch 编译器特性：即使启用了 CUDA Graphs 和 torch.compile，也能将每个 kernel 映射回其 PyTorch 层的 Fully Qualified Name (FQN)。完整说明见 PyTorch Issue #186026，实现已通过 PR #187061 合并。改进前：CUDA graph replay 中的 kernel 无法关联回其 PyTorch 层；改进后：每个 kernel 通过其 graph node ID 与对应层关联。核心挑战在于 CUDA Graphs 与 Inductor 会使 kernel 的来源变得模糊。如今开发者在推理场景中大量使用……</div>
+</div>
+<div class="article">
+<h2><a href="https://newsletter.pragmaticengineer.com/p/building-ai-agents-with-angie-jones" target="_blank" rel="noopener">与 Angie Jones 一起构建 AI 智能体</a></h2>
+<div class="source">
+    <span>📰 The Pragmatic Engineer</span>
+    <span>🕐 2026-12-17 01:06</span>
+    <span>🔗 <a href="https://newsletter.pragmaticengineer.com/p/building-ai-agents-with-angie-jones" target="_blank" rel="noopener">原文</a></span>
+</div>
+<div class="content">现在可在 YouTube、Spotify 和 Apple 上收听和观看。本页顶部可查看节目文字稿，底部可查看时间戳。本期由以下赞助商支持：• turbopuffer——当你需要将搜索规模扩大 10-100 倍，或需要隔离敏感数据时，可以选择的搜索数据库。Anthropic、The New York Times、Harvey 和 Cognition 都在 tpuf 上运行关键搜索工作负载。欢迎了解。• WorkOS Agent Auth：面向 agent 的前门。它处理 agent 连接到你应用的所有可能方式，并内置控制与监控功能。申请早期访问。• Linear——认识全新的 Linear：从第一条客户反馈到部署代码，提供全新的软件交付方式。Linear 现已推出 Signals（了解客户需求）和 Workbench（其云端……）</div>
+</div>
+<div class="article">
+<h2><a href="https://simonwillison.net/2026/Dec/16/sighting-420517649/" target="_blank" rel="noopener">加州褐鹈鹕</a></h2>
+<div class="source">
+    <span>📰 Simon Willison&#x27;s Weblog</span>
+    <span>🕐 2026-12-17 00:35</span>
+    <span>🔗 <a href="https://simonwillison.net/2026/Dec/16/sighting-420517649/" target="_blank" rel="noopener">原文</a></span>
+</div>
+<div class="content">加州棕鹈鹕，美国加州皮拉尔角港。今年这个时候当地海滩上仍有这些美丽的鹈鹕，并非好消息。海洋环境导致食物匮乏，这些鸟本应已返回分布区南端进入繁殖季。International Bird Rescue 在《棕鹈鹕的艰难冬季——海鸟本已艰难的一年雪上加霜》一文中对此进行了报道。他们目前收治了大量鹈鹕病患，欢迎您的资金支持。标签：野生动物</div>
+</div>
+<div class="article">
+<h2><a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/" target="_blank" rel="noopener">推进前沿网络防御：Gemini Titanium</a></h2>
+<div class="source">
+    <span>📰 AI</span>
+    <span>🕐 2026-12-17 00:00</span>
+    <span>🔗 <a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/" target="_blank" rel="noopener">原文</a></span>
+</div>
+<div class="content">Gemini Titanium 是我们前沿的网络安全模型，在网络防御方面具备最先进的性能。</div>
+</div>
+<div class="article">
+<h2><a href="https://huggingface.co/blog/huggingface/hugging-face-memo-series-security" target="_blank" rel="noopener">Hugging Face 备忘录系列</a></h2>
+<div class="source">
+    <span>📰 Hugging Face - Blog</span>
+    <span>🕐 2026-12-16 20:20</span>
+    <span>🔗 <a href="https://huggingface.co/blog/huggingface/hugging-face-memo-series-security" target="_blank" rel="noopener">原文</a></span>
+</div>
+<div class="content"></div>
+</div>
+<div class="article">
+<h2><a href="https://huggingface.co/blog/tokenizers-v1-release" target="_blank" rel="noopener">tokenizers v1.0.0：更快、更准确、无处不在。</a></h2>
+<div class="source">
+    <span>📰 Hugging Face - Blog</span>
+    <span>🕐 2026-12-16 08:00</span>
+    <span>🔗 <a href="https://huggingface.co/blog/tokenizers-v1-release" target="_blank" rel="noopener">原文</a></span>
+</div>
+<div class="content"># tokenizers v1.0.0：更快、更准确、无处不在
+
+经过三个月的候选版本测试，我们正式发布 tokenizers 库 `1.0.0` 版本：**速度较 0.23 提升最高达 50 倍**，且在 99.99% 的编码中生成相同的 token ids。我们的承诺是：让 Hugging Face tokenizers 成为 tokenization 的开放参考标准——既满足生产环境的性能需求，又为研究提供最大灵活性。我们致力于持续突破 tokenizers 在推理与训练中的性能边界。此次发布凝聚了 tokenization 生态一年的创新与改进，并与推动该领域的各项目开放协作完成。
+
+## 快速开始
+
+开始使用……</div>
+</div>
+<div class="article">
+<h2><a href="https://openai.com/business/customer-stories/brex-daybreak-security-reviews" target="_blank" rel="noopener">Brex如何测试Daybreak以加速安全审查</a></h2>
+<div class="source">
+    <span>📰 OpenAI News</span>
+    <span>🕐 2026-12-16 08:00</span>
+    <span>🔗 <a href="https://openai.com/business/customer-stories/brex-daybreak-security-reviews" target="_blank" rel="noopener">原文</a></span>
+</div>
+<div class="content">Brex正在应用安全领域测试Daybreak。其信任负责人分享了工程师在早期审查中关于警报优先级排序的经验。</div>
+</div>
+<div class="article">
+<h2><a href="https://huggingface.co/blog/diffusersjs" target="_blank" rel="noopener">推出 Diffusers.js：在浏览器中本地生成图像、视频和音乐</a></h2>
+<div class="source">
+    <span>📰 Hugging Face - Blog</span>
+    <span>🕐 2026-12-15 08:00</span>
+    <span>🔗 <a href="https://huggingface.co/blog/diffusersjs" target="_blank" rel="noopener">原文</a></span>
+</div>
+<div class="content"># 推出 Diffusers.js：在浏览器中本地生成图像、视频和音乐
+
+今天我们发布 **Diffusers.js**，这是一个 JavaScript 库，可在浏览器中以原生速度本地运行最先进的 diffusion 模型。你可以生成、编辑和放大图像，制作短视频，甚至创作歌曲，全部在你自己的 GPU 上运行，由自定义 WebGPU kernels 驱动。无需服务器，也无需 API key，这意味着你的 prompt 和生成内容都不会离开你的设备。
+
+## TL;DR
+
+- **八个模型系列，本地运行：** 图像方面包括 Qwen-Image 2.1、FLUX.3 Klein、Ideogram 4.6、DreamLite、Bonsai Image 和 Kandinsky ImageSR 2.0；视频方面包括 Wan 2.1；音乐方面包括 ACE-Step 1.5。
+- **JavaScript 版的 Diffusers API：** `from_pretrained`、LoRA、scheduler、CPU offload，以及与……匹配的 seeded generator。</div>
+</div>
+<div class="article">
+<h2><a href="https://huggingface.co/blog/phonon-small" target="_blank" rel="noopener">Phonon 更轻量：开源三款 12 MB 至 22 MB 的文本转语音模型</a></h2>
+<div class="source">
+    <span>📰 Hugging Face - Blog</span>
+    <span>🕐 2026-12-15 08:00</span>
+    <span>🔗 <a href="https://huggingface.co/blog/phonon-small" target="_blank" rel="noopener">原文</a></span>
+</div>
+<div class="content">Phonon 进一步缩小：开源三个 Text-to-Speech 模型，体积从 12 MB 到 22 MB。10 月 20 日，我们发布了 Gradium Phonon，这是一款无需服务器、无需网络即可运行的开源 text-to-speech。许多人反馈 31M 参数对微控制器、可穿戴设备、玩具、汽车、浏览器和旧手机来说仍然过大。今天我们开源三个更小的英文模型，下载体积最低仅 11.5 MB，缩小超过 5 倍。Phonon 4.5M 内置 9 种语音，嵌入权重中；Phonon 6.8M 支持任意自定义克隆与生成语音；Phonon 13M 同样支持任意自定义克隆与生成语音。你可以在 Gradium Studio 中通过文本描述设计自定义语音，或从短录音中克隆语音，然后下载用于 Phonon。没有其他如此小的模型能让你……</div>
+</div>
+    <div style="text-align:center;padding:24px;color:#aaa;font-size:.85rem">
+        由 Hermes Agent 自动生成 · AI 日报
+    </div>
+</div>
+</body>
+</html>
