@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+<title>AI 日报 — 2026-12-19</title>
+<style>/* 同上 serve_kb.py 的样式 */
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;background:#f5f5f5;color:#333;line-height:1.8;-webkit-text-size-adjust:100%}
+.container{max-width:720px;margin:0 auto;padding:16px}
+.header-bar{background:linear-gradient(135deg,#1a1a2e,#16213e);color:#fff;padding:16px 20px;display:flex;align-items:center;justify-content:space-between}
+.header-bar h1{font-size:1.2rem;font-weight:600}
+.header-bar .subtitle{font-size:.8rem;opacity:.7}
+.article{background:#fff;border-radius:12px;padding:24px 20px;box-shadow:0 1px 4px rgba(0,0,0,.06);margin:16px 0}
+.article h2{font-size:1.15rem;color:#1a1a2e;margin-bottom:8px}
+.article h2 a{color:#1a1a2e;text-decoration:none}
+.article .source{font-size:.8rem;color:#888;margin-bottom:12px;display:flex;gap:12px}
+.article img{max-width:100%;height:auto;border-radius:8px}
+.article p{margin:8px 0}
+.article a{color:#4a6cf7;word-break:break-all}
+.article pre{background:#1e1e2e;color:#cdd6f4;padding:16px;border-radius:8px;overflow-x:auto;font-size:.85rem;margin:12px 0}
+.article code{font-family:'SF Mono',Monaco,monospace;font-size:.9em}
+.article blockquote{border-left:3px solid #4a6cf7;padding:8px 16px;margin:12px 0;background:#f0f3ff;border-radius:0 8px 8px 0;color:#555}
+.index-link{display:inline-block;padding:10px 16px;background:#4a6cf7;color:#fff;border-radius:8px;text-decoration:none;font-size:.95rem;margin-bottom:16px}
+.day-heading{font-size:1.3rem;color:#1a1a2e;padding:16px 0 8px;border-bottom:2px solid #4a6cf7;margin-bottom:16px}
+</style>
+</head>
+<body>
+<div class="header-bar">
+    <div><h1>🤖 AI 日报</h1><div class="subtitle">2026-12-19</div></div>
+</div>
+<div class="container">
+    <a href="../" class="index-link">← 返回日报列表</a>
+    <div class="day-heading">📅 2026-12-19</div>
+    <div class="article">
+<h2><a href="https://pytorch.org/blog/capturing-a-diffusion-trajectory-in-a-cuda-graph-inside-a-running-speech-service/" target="_blank" rel="noopener">在运行中的语音服务内，使用CUDA Graph捕获扩散轨迹</a></h2>
+<div class="source">
+    <span>📰 Blog – PyTorch</span>
+    <span>🕐 2026-12-19 05:55</span>
+    <span>🔗 <a href="https://pytorch.org/blog/capturing-a-diffusion-trajectory-in-a-cuda-graph-inside-a-running-speech-service/" target="_blank" rel="noopener">原文</a></span>
+</div>
+<div class="content">TL;DR：torch.cuda.graph 在隔离基准测试中易于使用。真正的难题出现在我们将捕获的 graph 移入服务环境后，此时其他线程上还运行着其他工作。在单块 NVIDIA RTX PRO 6000 Blackwell GPU 上使用 PyTorch 2.9 和 NVIDIA CUDA 12.8，捕获的 diffusion trajectory 将一分钟输入的中位请求时间从 16.445 s 降至 12.916 s，约降低 21%，且解码后的音频样本在全部 232 个评估片段上与基线一致。本文介绍出现的问题、所做的改动以及如何验证结果。动机：我开发了 Diffio AI，用于去除语音录音中的噪声，并致力于保留说话人的声音和用词。我们的 3.5 模型包含一条自回归语言模型路径和一个 diffusion 组件。diffusion 循环会反复启动相同的 GPU kernel……</div>
+</div>
+<div class="article">
+<h2><a href="https://simonwillison.net/2026/Dec/18/search-open-data-portals/" target="_blank" rel="noopener">搜索开放数据门户并将数据导入 Datasette（Datasette 降临节日历第 18 天）</a></h2>
+<div class="source">
+    <span>📰 Simon Willison&#x27;s Weblog</span>
+    <span>🕐 2026-12-19 05:31</span>
+    <span>🔗 <a href="https://simonwillison.net/2026/Dec/18/search-open-data-portals/" target="_blank" rel="noopener">原文</a></span>
+</div>
+<div class="content">搜索开放数据门户并将数据导入 Datasette（Datasette Advent 第 18 天）。今天为 Datasette Advent 推出两个新插件：datasette-import-from-url 提供 UI，可粘贴 CSV、TSV 和 JSON 数据的 URL 以导入表中；datasette-open-data-search 搜索 Socrata 政府开放数据门户中的数据 URL，并预填 import-from-url 表单以启动导入。你可以直接在浏览器中的 Datasette Lite 里试用。标签：open-data、youtube、datasette、datasette-lite。</div>
+</div>
+<div class="article">
+<h2><a href="https://pytorch.org/blog/pytorch-and-vllm-partner-with-hugging-face-on-xet-optimized-container-images/" target="_blank" rel="noopener">PyTorch 与 vLLM 携手 Hugging Face 推出 Xet 优化容器镜像</a></h2>
+<div class="source">
+    <span>📰 Blog – PyTorch</span>
+    <span>🕐 2026-12-19 02:57</span>
+    <span>🔗 <a href="https://pytorch.org/blog/pytorch-and-vllm-partner-with-hugging-face-on-xet-optimized-container-images/" target="_blank" rel="noopener">原文</a></span>
+</div>
+<div class="content">PyTorch 和 vLLM 正与 Hugging Face 合作推出 Hugging Face Xet 优化的容器镜像仓库 cr.hf.co，现已向所有人开放。PyTorch 的 nightly、CI 和 CD 镜像以及 vLLM 的 release 和 nightly 镜像已在该仓库上线，同时也继续在 Docker Hub 和 GitHub Container Registry 提供。容器镜像体积庞大且每日更新：一个带 CUDA 的 PyTorch nightly 镜像压缩后约 15 GB，每天发布新版本，且覆盖多个 CUDA 版本。但镜像的大部分内容日复一日保持不变——CUDA、cuDNN、NCCL 和 Python 环境基本不变，主要变化的是 PyTorch 本身。问题在于传统镜像仓库无法识别这一点：对它们而言，一个 layer 要么与之前完全相同，要么……</div>
+</div>
+<div class="article">
+<h2><a href="https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/" target="_blank" rel="noopener">谷歌2026年度回顾：智能体时代的研究突破</a></h2>
+<div class="source">
+    <span>📰 AI</span>
+    <span>🕐 2026-12-19 00:00</span>
+    <span>🔗 <a href="https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/" target="_blank" rel="noopener">原文</a></span>
+</div>
+<div class="content">回顾Google这一年的进展，这些进展改变了人们工作、创作和解决问题的方式。</div>
+</div>
+<div class="article">
+<h2><a href="https://openai.com/index/human-oversight-of-ai-research" target="_blank" rel="noopener">保持参与：衡量人类对智能体介导的AI研究的监督</a></h2>
+<div class="source">
+    <span>📰 OpenAI News</span>
+    <span>🕐 2026-12-18 19:30</span>
+    <span>🔗 <a href="https://openai.com/index/human-oversight-of-ai-research" target="_blank" rel="noopener">原文</a></span>
+</div>
+<div class="content">OpenAI 衡量 AI 研究中的人类监督，追踪 Codex 在设计实验时所做的决策，以及研究人员识别这些决策的频率。</div>
+</div>
+<div class="article">
+<h2><a href="https://openai.com/index/introducing-gpt-live-1-2" target="_blank" rel="noopener">推出支持全双工视频的 GPT-Live-1.2</a></h2>
+<div class="source">
+    <span>📰 OpenAI News</span>
+    <span>🕐 2026-12-18 16:00</span>
+    <span>🔗 <a href="https://openai.com/index/introducing-gpt-live-1-2" target="_blank" rel="noopener">原文</a></span>
+</div>
+<div class="content">GPT-Live-1.2 为 ChatGPT 和 OpenAI API 带来全双工视频功能。它能在实时聆听并回应你的同时，看到你分享的内容。</div>
+</div>
+<div class="article">
+<h2><a href="https://openai.com/index/how-we-built-intelligent-ui" target="_blank" rel="noopener">我们如何在ChatGPT中构建智能UI</a></h2>
+<div class="source">
+    <span>📰 OpenAI News</span>
+    <span>🕐 2026-12-18 16:00</span>
+    <span>🔗 <a href="https://openai.com/index/how-we-built-intelligent-ui" target="_blank" rel="noopener">原文</a></span>
+</div>
+<div class="content">了解 OpenAI 如何在 ChatGPT 中构建 Intelligent UI：采用新的响应格式、服务端编译器、客户端运行时和平台原生渲染器。</div>
+</div>
+<div class="article">
+<h2><a href="https://huggingface.co/blog/qwen4-harness-adapters" target="_blank" rel="noopener">最优秀的 Qwen4 harness 适配器：单一 LoRA 适配器，助力各级推理水平的高效智能体编程</a></h2>
+<div class="source">
+    <span>📰 Hugging Face - Blog</span>
+    <span>🕐 2026-12-18 08:00</span>
+    <span>🔗 <a href="https://huggingface.co/blog/qwen4-harness-adapters" target="_blank" rel="noopener">原文</a></span>
+</div>
+<div class="content"># Qwen4 最佳 harness 适配器：单一 LoRA 适配器实现各推理级别的高效智能体编程
+
+像 `high` 一样思考，像 `low` 一样消耗。在 SWE-bench Pro Hard 上，我们的 Qwen4-35B-A3B harness 适配器在 `high` 推理强度下，每次成功尝试的输出 token 数比基础模型在 `low` 下**少 21%**。在 `high` 下，两个模型的解决率均为 **69.3%**（avg@3，即每个任务三次尝试的平均解决率）。图 1 展示了在 `low`、`high` 和 `xhigh` 之间切换时准确率与 token 用量的变化。模型卡对比了适配器与基础模型。该图表使用了一组不同的任务来计算 token 数，因为它仅包含所有展示模型均解决的任务。*图 1. 每条线连接一个模型的三个推理级别。切换基准测试至……*</div>
+</div>
+<div class="article">
+<h2><a href="https://openai.com/index/market-beyond-your-means" target="_blank" rel="noopener">超出你承受能力的市场</a></h2>
+<div class="source">
+    <span>📰 OpenAI News</span>
+    <span>🕐 2026-12-18 08:00</span>
+    <span>🔗 <a href="https://openai.com/index/market-beyond-your-means" target="_blank" rel="noopener">原文</a></span>
+</div>
+<div class="content">使用ChatGPT进行营销，借助全新的Marketing plugin，将客户调研转化为campaign briefs、符合品牌调性的邮件、广告和视频。</div>
+</div>
+<div class="article">
+<h2><a href="https://huggingface.co/blog/smolswarm" target="_blank" rel="noopener">SmolSwarm：通过自蒸馏学习协作</a></h2>
+<div class="source">
+    <span>📰 Hugging Face - Blog</span>
+    <span>🕐 2026-12-17 08:00</span>
+    <span>🔗 <a href="https://huggingface.co/blog/smolswarm" target="_blank" rel="noopener">原文</a></span>
+</div>
+<div class="content"># SmolSwarm：通过自蒸馏学习协作
+
+> *我们展示了一种简单的训练方法，如何将开放模型转变为高效的团队成员，以少量 token 达到更大规模 swarm 的性能。*
+
+在 agent swarm 中，多个 agent 并行朝着共同目标工作，探索不同方法并相互借鉴发现。虽然这让 swarm 能更快解决复杂问题，但消耗的 token 数量会迅速累积。例如，构建 PyBot（一个纯 Python 聊天机器人，在日常对话上可与 SmolLM-360M 媲美）耗费了 1,000 个 agent 近 5000 亿 token。这消耗了太多 token！在这一规模下，token 效率成为关键问题。**通过扩展 agent 数量所取得的成果，有多少可以通过……来实现**</div>
+</div>
+    <div style="text-align:center;padding:24px;color:#aaa;font-size:.85rem">
+        由 Hermes Agent 自动生成 · AI 日报
+    </div>
+</div>
+</body>
+</html>
