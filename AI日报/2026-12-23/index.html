@@ -33,6 +33,60 @@ body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;b
     <a href="../" class="index-link">← 返回日报列表</a>
     <div class="day-heading">📅 2026-12-23</div>
     <div class="article">
+<h2><a href="https://simonwillison.net/2026/Dec/23/boris-cherny/" target="_blank" rel="noopener">引用Boris Cherny</a></h2>
+<div class="source">
+    <span>📰 Simon Willison&#x27;s Weblog</span>
+    <span>🕐 2026-12-23 18:29</span>
+    <span>🔗 <a href="https://simonwillison.net/2026/Dec/23/boris-cherny/" target="_blank" rel="noopener">原文</a></span>
+</div>
+<div class="content">Claude Code于2025年2月发布时，Claude编写的代码仅占Anthropic合并代码的个位数低百分比。十五个月后，这一比例超过80%；如今已接近100%，而Boris Cherny本人已一年多未手写一行代码。他提到，团队最初制定六个月路线图，第一份耗时4-6个月完成，之后依次缩短为2-3个月、1个月，最终放弃长期路线图，转而专注于改进迭代流程、确定下一步要构建什么。Boris Cherny总结道：“我们正在进入软件奇点。”标签：coding-agents、anthropic、claude、generative-ai、boris-cherny、ai、llms、ai-assisted-programming。</div>
+</div>
+<div class="article">
+<h2><a href="https://simonwillison.net/2026/Dec/22/opentelemetry-traces/" target="_blank" rel="noopener">在Datasette中使用OpenTelemetry追踪修复慢SQL（Datasette降临节日历第22天）</a></h2>
+<div class="source">
+    <span>📰 Simon Willison&#x27;s Weblog</span>
+    <span>🕐 2026-12-23 07:58</span>
+    <span>🔗 <a href="https://simonwillison.net/2026/Dec/22/opentelemetry-traces/" target="_blank" rel="noopener">原文</a></span>
+</div>
+<div class="content">Alex Garcia今年早些时候为Datasette添加了OpenTelemetry支持。在今天的Datasette Advent视频中，他利用该功能追踪一个基于700万条航班数据的仪表盘中的慢SQL查询，并通过添加索引修复了问题。视频介绍了Alex开发的三个插件：datasette-otel-viewer用于本地调试traces，datasette-otel-otlp-exporter用于将traces发送至OTLP端点，datasette-otel-file-exporter用于将traces导出为JSON或Parquet格式（支持本地或S3）。标签：youtube、datasette、alex-garcia、opentelemetry。</div>
+</div>
+<div class="article">
+<h2><a href="https://simonwillison.net/2026/Dec/22/datasette-export-database/" target="_blank" rel="noopener">datasette-export-database 0.3a3</a></h2>
+<div class="source">
+    <span>📰 Simon Willison&#x27;s Weblog</span>
+    <span>🕐 2026-12-23 07:57</span>
+    <span>🔗 <a href="https://simonwillison.net/2026/Dec/22/datasette-export-database/" target="_blank" rel="noopener">原文</a></span>
+</div>
+<div class="content">发布：datasette-export-database 0.3a3 修复了一个 bug，该 bug 可能导致导出带有恶意文件名的数据库时触发代码执行。#8 由 Claude Opus 5.6 在我将该插件集成到另一个项目时发现。</div>
+</div>
+<div class="article">
+<h2><a href="https://simonwillison.net/2026/Dec/22/llm-anthropic/" target="_blank" rel="noopener">llm-anthropic 0.32</a></h2>
+<div class="source">
+    <span>📰 Simon Willison&#x27;s Weblog</span>
+    <span>🕐 2026-12-23 07:53</span>
+    <span>🔗 <a href="https://simonwillison.net/2026/Dec/22/llm-anthropic/" target="_blank" rel="noopener">原文</a></span>
+</div>
+<div class="content">发布：llm-anthropic 0.32 新增模型 claude-opus-5.6 和 claude-sonnet-5.6 #110 标签：llm、anthropic、claude</div>
+</div>
+<div class="article">
+<h2><a href="https://simonwillison.net/2026/Dec/22/asgi-gzip/" target="_blank" rel="noopener">asgi-gzip 0.4</a></h2>
+<div class="source">
+    <span>📰 Simon Willison&#x27;s Weblog</span>
+    <span>🕐 2026-12-23 07:49</span>
+    <span>🔗 <a href="https://simonwillison.net/2026/Dec/22/asgi-gzip/" target="_blank" rel="noopener">原文</a></span>
+</div>
+<div class="content">发布：asgi-gzip 0.4 我的 asgi-gzip 库模仿 Starlette 的 gzip 压缩支持，采用抓取技术来提醒我该库的变更。此版本跟进了 Starlette 的最新实现，包括在线程中为大型响应运行压缩任务（Pyodide 除外，因为该平台不支持额外线程）。标签：starlette, gzip, asgi, pyodide</div>
+</div>
+<div class="article">
+<h2><a href="https://simonwillison.net/2026/Dec/21/safehttpx-evaluation/" target="_blank" rel="noopener">使用 safehttpx 获取和流式传输用户提供的 URL</a></h2>
+<div class="source">
+    <span>📰 Simon Willison&#x27;s Weblog</span>
+    <span>🕐 2026-12-21 12:55</span>
+    <span>🔗 <a href="https://simonwillison.net/2026/Dec/21/safehttpx-evaluation/" target="_blank" rel="noopener">原文</a></span>
+</div>
+<div class="content">研究：使用 safehttpx 获取和流式传输用户提供的 URL。在 Web 应用内部发起用户触发的 HTTP 请求是一个相当棘手的问题。你需要考虑诸如 Server-side request forgery 之类的攻击，攻击者利用你的服务器代理访问其原本无法访问的资源，例如 AWS EC2 的 http://169.254.169.254/latest/meta-data/ 端点。你需要防范恶意超大响应，或 tarpit URL——这类 URL 以故意极慢的速度回传内容，从而拖住你的客户端。你还需要警惕 DNS rebinding 攻击：从攻击者的服务器解析 DNS，随后在你的初始检查与最终响应之间将结果切换为恶意内容。我一直在寻找一个 Python 库……</div>
+</div>
+<div class="article">
 <h2><a href="https://openai.com/index/chatgpt-financial-services-updates" target="_blank" rel="noopener">面向金融服务的新版ChatGPT借助GPT-6.3 Astra变得更智能</a></h2>
 <div class="source">
     <span>📰 OpenAI News</span>
