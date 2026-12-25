@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-24",
+  "generated_at": "2026-12-25",
   "summary": {
-    "total_cost_7d": 0.0882,
-    "total_cost_30d": 0.4355,
-    "avg_daily_cost_7d": 0.0126,
-    "avg_daily_input_tokens": 68824,
-    "avg_daily_output_tokens": 10573
+    "total_cost_7d": 0.0824,
+    "total_cost_30d": 0.4275,
+    "avg_daily_cost_7d": 0.0118,
+    "avg_daily_input_tokens": 65457,
+    "avg_daily_output_tokens": 9298
   },
   "deepseek_balance": {
-    "usd": 0.0,
-    "cny": 11.78
+    "cny": 11.74,
+    "usd": 0.0
   },
   "pricing": {
     "deepseek-v4-flash": {
@@ -35,58 +35,30 @@
   },
   "daily": [
     {
-      "date": "2026-10-25",
-      "sessions": 3,
-      "messages": 19,
-      "tool_calls": 7,
-      "input_tokens": 26869,
-      "output_tokens": 2112,
-      "reasoning_tokens": 0,
-      "cache_read": 73088,
-      "cache_write": 0,
-      "computed_cost": 0.004353020000000001,
-      "estimated_cost_usd": 0.0,
-      "actual_cost_usd": 0.0,
-      "models": {
-        "deepseek-v4-flash": {
-          "input_tokens": 26869,
-          "output_tokens": 2112,
-          "cost": 0.004353020000000001,
-          "sessions": 3
-        }
-      },
-      "sources": {
-        "cron": {
-          "sessions": 3,
-          "cost": 0.004353020000000001
-        }
-      }
-    },
-    {
       "date": "2026-10-26",
-      "sessions": 9,
-      "messages": 77,
-      "tool_calls": 32,
-      "input_tokens": 70935,
-      "output_tokens": 14469,
+      "sessions": 8,
+      "messages": 60,
+      "tool_calls": 23,
+      "input_tokens": 59004,
+      "output_tokens": 11882,
       "reasoning_tokens": 0,
-      "cache_read": 399232,
+      "cache_read": 355584,
       "cache_write": 0,
-      "computed_cost": 0.01398222,
+      "computed_cost": 0.01158752,
       "estimated_cost_usd": 0.0,
       "actual_cost_usd": 0.0,
       "models": {
         "deepseek-v4-flash": {
-          "input_tokens": 70935,
-          "output_tokens": 14469,
-          "cost": 0.01398222,
-          "sessions": 9
+          "input_tokens": 59004,
+          "output_tokens": 11882,
+          "cost": 0.01158752,
+          "sessions": 8
         }
       },
       "sources": {
         "cron": {
-          "sessions": 9,
-          "cost": 0.01398222
+          "sessions": 8,
+          "cost": 0.01158752
         }
       }
     },
@@ -1716,29 +1688,57 @@
     },
     {
       "date": "2026-12-24",
-      "sessions": 6,
-      "messages": 33,
-      "tool_calls": 14,
-      "input_tokens": 46602,
-      "output_tokens": 5542,
+      "sessions": 9,
+      "messages": 68,
+      "tool_calls": 30,
+      "input_tokens": 70644,
+      "output_tokens": 9028,
       "reasoning_tokens": 0,
-      "cache_read": 163584,
+      "cache_read": 285312,
       "cache_write": 0,
-      "computed_cost": 0.00807604,
+      "computed_cost": 0.012418,
       "estimated_cost_usd": 0.0,
       "actual_cost_usd": 0.0,
       "models": {
         "deepseek-v4-flash": {
-          "input_tokens": 46602,
-          "output_tokens": 5542,
-          "cost": 0.00807604,
-          "sessions": 6
+          "input_tokens": 70644,
+          "output_tokens": 9028,
+          "cost": 0.012418,
+          "sessions": 9
         }
       },
       "sources": {
         "cron": {
-          "sessions": 6,
-          "cost": 0.00807604
+          "sessions": 9,
+          "cost": 0.012418
+        }
+      }
+    },
+    {
+      "date": "2026-12-25",
+      "sessions": 1,
+      "messages": 0,
+      "tool_calls": 0,
+      "input_tokens": 5358,
+      "output_tokens": 393,
+      "reasoning_tokens": 0,
+      "cache_read": 4608,
+      "cache_write": 0,
+      "computed_cost": 0.0008601600000000001,
+      "estimated_cost_usd": 0.0,
+      "actual_cost_usd": 0.0,
+      "models": {
+        "deepseek-v4-flash": {
+          "input_tokens": 5358,
+          "output_tokens": 393,
+          "cost": 0.0008601600000000001,
+          "sessions": 1
+        }
+      },
+      "sources": {
+        "cron": {
+          "sessions": 1,
+          "cost": 0.0008601600000000001
         }
       }
     }
