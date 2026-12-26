@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-25",
+  "generated_at": "2026-12-26",
   "summary": {
-    "total_cost_7d": 0.0892,
-    "total_cost_30d": 0.4343,
-    "avg_daily_cost_7d": 0.0127,
-    "avg_daily_input_tokens": 70848,
-    "avg_daily_output_tokens": 10097
+    "total_cost_7d": 0.0786,
+    "total_cost_30d": 0.4294,
+    "avg_daily_cost_7d": 0.0112,
+    "avg_daily_input_tokens": 61733,
+    "avg_daily_output_tokens": 9244
   },
   "deepseek_balance": {
     "usd": 0.0,
-    "cny": 11.61
+    "cny": 11.57
   },
   "pricing": {
     "deepseek-v4-flash": {
@@ -35,58 +35,30 @@
   },
   "daily": [
     {
-      "date": "2026-10-26",
-      "sessions": 3,
-      "messages": 22,
-      "tool_calls": 8,
-      "input_tokens": 20114,
-      "output_tokens": 2252,
-      "reasoning_tokens": 0,
-      "cache_read": 105600,
-      "cache_write": 0,
-      "computed_cost": 0.0034465200000000002,
-      "estimated_cost_usd": 0.0,
-      "actual_cost_usd": 0.0,
-      "models": {
-        "deepseek-v4-flash": {
-          "input_tokens": 20114,
-          "output_tokens": 2252,
-          "cost": 0.0034465200000000002,
-          "sessions": 3
-        }
-      },
-      "sources": {
-        "cron": {
-          "sessions": 3,
-          "cost": 0.0034465200000000002
-        }
-      }
-    },
-    {
       "date": "2026-10-27",
-      "sessions": 9,
-      "messages": 72,
-      "tool_calls": 30,
-      "input_tokens": 50222,
-      "output_tokens": 12973,
+      "sessions": 8,
+      "messages": 50,
+      "tool_calls": 19,
+      "input_tokens": 39809,
+      "output_tokens": 9236,
       "reasoning_tokens": 0,
-      "cache_read": 303744,
+      "cache_read": 225792,
       "cache_write": 0,
-      "computed_cost": 0.010663520000000001,
+      "computed_cost": 0.008159340000000001,
       "estimated_cost_usd": 0.0,
       "actual_cost_usd": 0.0,
       "models": {
         "deepseek-v4-flash": {
-          "input_tokens": 50222,
-          "output_tokens": 12973,
-          "cost": 0.010663520000000001,
-          "sessions": 9
+          "input_tokens": 39809,
+          "output_tokens": 9236,
+          "cost": 0.008159340000000001,
+          "sessions": 8
         }
       },
       "sources": {
         "cron": {
-          "sessions": 9,
-          "cost": 0.010663520000000001
+          "sessions": 8,
+          "cost": 0.008159340000000001
         }
       }
     },
@@ -1716,29 +1688,57 @@
     },
     {
       "date": "2026-12-25",
-      "sessions": 6,
-      "messages": 35,
-      "tool_calls": 14,
-      "input_tokens": 43092,
-      "output_tokens": 5989,
+      "sessions": 9,
+      "messages": 64,
+      "tool_calls": 26,
+      "input_tokens": 69360,
+      "output_tokens": 8411,
       "reasoning_tokens": 0,
-      "cache_read": 264832,
+      "cache_read": 363648,
       "cache_write": 0,
-      "computed_cost": 0.0077098,
+      "computed_cost": 0.012065480000000002,
       "estimated_cost_usd": 0.0,
       "actual_cost_usd": 0.0,
       "models": {
         "deepseek-v4-flash": {
-          "input_tokens": 43092,
-          "output_tokens": 5989,
-          "cost": 0.0077098,
-          "sessions": 6
+          "input_tokens": 69360,
+          "output_tokens": 8411,
+          "cost": 0.012065480000000002,
+          "sessions": 9
         }
       },
       "sources": {
         "cron": {
-          "sessions": 6,
-          "cost": 0.0077098
+          "sessions": 9,
+          "cost": 0.012065480000000002
+        }
+      }
+    },
+    {
+      "date": "2026-12-26",
+      "sessions": 1,
+      "messages": 0,
+      "tool_calls": 0,
+      "input_tokens": 4648,
+      "output_tokens": 271,
+      "reasoning_tokens": 0,
+      "cache_read": 4608,
+      "cache_write": 0,
+      "computed_cost": 0.0007266000000000001,
+      "estimated_cost_usd": 0.0,
+      "actual_cost_usd": 0.0,
+      "models": {
+        "deepseek-v4-flash": {
+          "input_tokens": 4648,
+          "output_tokens": 271,
+          "cost": 0.0007266000000000001,
+          "sessions": 1
+        }
+      },
+      "sources": {
+        "cron": {
+          "sessions": 1,
+          "cost": 0.0007266000000000001
         }
       }
     }
