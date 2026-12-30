@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+<title>AI 日报 — 2026-12-30</title>
+<style>/* 同上 serve_kb.py 的样式 */
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;background:#f5f5f5;color:#333;line-height:1.8;-webkit-text-size-adjust:100%}
+.container{max-width:720px;margin:0 auto;padding:16px}
+.header-bar{background:linear-gradient(135deg,#1a1a2e,#16213e);color:#fff;padding:16px 20px;display:flex;align-items:center;justify-content:space-between}
+.header-bar h1{font-size:1.2rem;font-weight:600}
+.header-bar .subtitle{font-size:.8rem;opacity:.7}
+.article{background:#fff;border-radius:12px;padding:24px 20px;box-shadow:0 1px 4px rgba(0,0,0,.06);margin:16px 0}
+.article h2{font-size:1.15rem;color:#1a1a2e;margin-bottom:8px}
+.article h2 a{color:#1a1a2e;text-decoration:none}
+.article .source{font-size:.8rem;color:#888;margin-bottom:12px;display:flex;gap:12px}
+.article img{max-width:100%;height:auto;border-radius:8px}
+.article p{margin:8px 0}
+.article a{color:#4a6cf7;word-break:break-all}
+.article pre{background:#1e1e2e;color:#cdd6f4;padding:16px;border-radius:8px;overflow-x:auto;font-size:.85rem;margin:12px 0}
+.article code{font-family:'SF Mono',Monaco,monospace;font-size:.9em}
+.article blockquote{border-left:3px solid #4a6cf7;padding:8px 16px;margin:12px 0;background:#f0f3ff;border-radius:0 8px 8px 0;color:#555}
+.index-link{display:inline-block;padding:10px 16px;background:#4a6cf7;color:#fff;border-radius:8px;text-decoration:none;font-size:.95rem;margin-bottom:16px}
+.day-heading{font-size:1.3rem;color:#1a1a2e;padding:16px 0 8px;border-bottom:2px solid #4a6cf7;margin-bottom:16px}
+</style>
+</head>
+<body>
+<div class="header-bar">
+    <div><h1>🤖 AI 日报</h1><div class="subtitle">2026-12-30</div></div>
+</div>
+<div class="container">
+    <a href="../" class="index-link">← 返回日报列表</a>
+    <div class="day-heading">📅 2026-12-30</div>
+    <div class="article">
+<h2><a href="https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/" target="_blank" rel="noopener">Datasette 视频降临节日历回顾</a></h2>
+<div class="source">
+    <span>📰 Simon Willison&#x27;s Weblog</span>
+    <span>🕐 2026-12-30 04:24</span>
+    <span>🔗 <a href="https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/" target="_blank" rel="noopener">原文</a></span>
+</div>
+<div class="content">从12月1日到25日，我每天发布一个短视频，展示2026年我们为Datasette工具生态新增的一项功能。其中22个视频由我录制，另外3个由Alex Garcia制作。以下是对Datasette advent calendar项目的回顾。项目目标：重大功能发布、Alex Garcia的视频贡献、视频录制与剪辑、使用coding agents剪辑视频、构建带注释的文字稿、恢复崩溃的Descript会话、数据统计、来年经验。项目目标：我决定开展这个项目时有两个目标。第一是填补Datasette文档中的一大空白：我们今年发布了很多内容，但大部分仅以README更新、发布……的形式记录。</div>
+</div>
+<div class="article">
+<h2><a href="https://pytorch.org/blog/from-atomic-contention-to-100x-speedups-redesigning-pytorchs-index_select-backward-on-amd-gpus/" target="_blank" rel="noopener">从原子竞争到100倍加速：在AMD GPU上重新设计PyTorch的index_select反向传播</a></h2>
+<div class="source">
+    <span>📰 Blog – PyTorch</span>
+    <span>🕐 2026-12-30 01:55</span>
+    <span>🔗 <a href="https://pytorch.org/blog/from-atomic-contention-to-100x-speedups-redesigning-pytorchs-index_select-backward-on-amd-gpus/" target="_blank" rel="noopener">原文</a></span>
+</div>
+<div class="content">TL;DR 为消除重复密集型推荐模型批次中严重的原子加法争用，Meta 与 AMD 贡献者重新设计了 AMD GPU（AMD Instinct MI300X 和 MI350X）上 PyTorch 的 index_select 反向路径，用基于排序的分块归约策略替代直接原子 scatter-add，并将其接入 index_add_ 底层。新路径最高实现 119 倍加速，在符合条件的调用中几何平均加速 5.6x–6.7x。推荐模型常处理包含重复用户或物品 ID 的批次。对这些 ID 去重后，模型可对每个唯一 ID 仅执行一次 embedding 查找及其他按 ID 计算，避免冗余工作。随后 index_select 将结果映射回原始批次位置，如图 1 所示。图 1. 去重可避免……</div>
+</div>
+<div class="article">
+<h2><a href="https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/" target="_blank" rel="noopener">2026年12月发布的最新AI新闻</a></h2>
+<div class="source">
+    <span>📰 AI</span>
+    <span>🕐 2026-12-29 23:00</span>
+    <span>🔗 <a href="https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/" target="_blank" rel="noopener">原文</a></span>
+</div>
+<div class="content">以下是 Google 2026 年 12 月的最新 AI 动态</div>
+</div>
+<div class="article">
+<h2><a href="https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/" target="_blank" rel="noopener">2026年我们最大的60项公告</a></h2>
+<div class="source">
+    <span>📰 AI</span>
+    <span>🕐 2026-12-29 23:00</span>
+    <span>🔗 <a href="https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/" target="_blank" rel="noopener">原文</a></span>
+</div>
+<div class="content">2026年Google AI重要发布月度时间线：涵盖Gemini 4、Gemini Omni、Pixel 11等60项重点发布。</div>
+</div>
+    <div style="text-align:center;padding:24px;color:#aaa;font-size:.85rem">
+        由 Hermes Agent 自动生成 · AI 日报
+    </div>
+</div>
+</body>
+</html>
