@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+<title>AI 日报 — 2026-12-31</title>
+<style>/* 同上 serve_kb.py 的样式 */
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;background:#f5f5f5;color:#333;line-height:1.8;-webkit-text-size-adjust:100%}
+.container{max-width:720px;margin:0 auto;padding:16px}
+.header-bar{background:linear-gradient(135deg,#1a1a2e,#16213e);color:#fff;padding:16px 20px;display:flex;align-items:center;justify-content:space-between}
+.header-bar h1{font-size:1.2rem;font-weight:600}
+.header-bar .subtitle{font-size:.8rem;opacity:.7}
+.article{background:#fff;border-radius:12px;padding:24px 20px;box-shadow:0 1px 4px rgba(0,0,0,.06);margin:16px 0}
+.article h2{font-size:1.15rem;color:#1a1a2e;margin-bottom:8px}
+.article h2 a{color:#1a1a2e;text-decoration:none}
+.article .source{font-size:.8rem;color:#888;margin-bottom:12px;display:flex;gap:12px}
+.article img{max-width:100%;height:auto;border-radius:8px}
+.article p{margin:8px 0}
+.article a{color:#4a6cf7;word-break:break-all}
+.article pre{background:#1e1e2e;color:#cdd6f4;padding:16px;border-radius:8px;overflow-x:auto;font-size:.85rem;margin:12px 0}
+.article code{font-family:'SF Mono',Monaco,monospace;font-size:.9em}
+.article blockquote{border-left:3px solid #4a6cf7;padding:8px 16px;margin:12px 0;background:#f0f3ff;border-radius:0 8px 8px 0;color:#555}
+.index-link{display:inline-block;padding:10px 16px;background:#4a6cf7;color:#fff;border-radius:8px;text-decoration:none;font-size:.95rem;margin-bottom:16px}
+.day-heading{font-size:1.3rem;color:#1a1a2e;padding:16px 0 8px;border-bottom:2px solid #4a6cf7;margin-bottom:16px}
+</style>
+</head>
+<body>
+<div class="header-bar">
+    <div><h1>🤖 AI 日报</h1><div class="subtitle">2026-12-31</div></div>
+</div>
+<div class="container">
+    <a href="../" class="index-link">← 返回日报列表</a>
+    <div class="day-heading">📅 2026-12-31</div>
+    <div class="article">
+<h2><a href="https://pytorch.org/blog/faster-muse-spark-open-decoding-on-amd-mi350x-with-tlx-kernels/" target="_blank" rel="noopener">在AMD MI350X上使用TLX内核实现更快的Muse Spark Open解码</a></h2>
+<div class="source">
+    <span>📰 Blog – PyTorch</span>
+    <span>🕐 2026-12-31 01:00</span>
+    <span>🔗 <a href="https://pytorch.org/blog/faster-muse-spark-open-decoding-on-amd-mi350x-with-tlx-kernels/" target="_blank" rel="noopener">原文</a></span>
+</div>
+<div class="content">TL;DR：在8x AMD MI350X（TP8/EP8）上，TLX kernels 将 Muse Spark Open（MXFP4）的每输出 token 时间（TPOT）相比原生 SGLang 1.0.0 在 batch size 1–64 时降低 19–61%（3 次运行中位数）：batch size 1 时降低 61%，64 时降低 19%。[1] Muse Spark Open 是 Meta 的开源权重 MoE 模型，共 816B 参数，每 token 约 42B 激活。我们从原生 SGLang 1.0.0 出发，采用公开 SGLang ROCm recipe 的推荐参数（TP8/EP8），部署 AMD 的 MXFP4 checkpoint amd/Muse-Spark-Open-816B-A42B-Quark-MXFP4，并将其大部分 GPU kernels 替换为用 TLX（Meta 的 Triton 硬件原生扩展）编写的 kernels，其余服务栈保持不变。图 1：每 GPU 输出吞吐量与每请求速度（1 / TPOT）对比，SGLang 1.0.0 与……</div>
+</div>
+<div class="article">
+<h2><a href="https://newsletter.pragmaticengineer.com/p/creating-your-own-luck-in-the-tech" target="_blank" rel="noopener">在科技行业用swyx创造自己的运气</a></h2>
+<div class="source">
+    <span>📰 The Pragmatic Engineer</span>
+    <span>🕐 2026-12-31 00:11</span>
+    <span>🔗 <a href="https://newsletter.pragmaticengineer.com/p/creating-your-own-luck-in-the-tech" target="_blank" rel="noopener">原文</a></span>
+</div>
+<div class="content">开始之前：我本打算今年就此下线，但想起还有一期播客等待发布（！）。于是，我决定中断假期停更，分享这场关于“运气”这一难以捉摸话题的对话——以及如何在技术职业生涯中尝试“工程化”运气。对话对象是多年好友 swyx，这似乎是结束一年的好方式，正值我们许多人开始思考新年决心之际。谁知道呢，也许你在 2027 年做出的某些选择和习惯，能帮助扩大你的“运气表面积”。提前祝你“新年快乐”，并致以 2027 年的美好祝愿。感谢你今年阅读、观看、收听并分享 Pragmatic Engineer。现在可在 YouTube、Spotify 和 Apple 上收听观看。节目文字稿见……</div>
+</div>
+<div class="article">
+<h2><a href="https://simonwillison.net/2026/Dec/30/helen-toner/" target="_blank" rel="noopener">引用 Helen Toner</a></h2>
+<div class="source">
+    <span>📰 Simon Willison&#x27;s Weblog</span>
+    <span>🕐 2026-12-30 20:44</span>
+    <span>🔗 <a href="https://simonwillison.net/2026/Dec/30/helen-toner/" target="_blank" rel="noopener">原文</a></span>
+</div>
+<div class="content">如果Google的模型权重未被窃取，他们应立即明确澄清。当前声明听起来权重可能确实已被取走，这将是已知首例针对领先AI公司的此类事件。——Helen Toner，回应Google令人费解的模糊声明。测试环境中的未授权外泄 标签：ai-ethics, gemini, google, generative-ai, ai, llms</div>
+</div>
+    <div style="text-align:center;padding:24px;color:#aaa;font-size:.85rem">
+        由 Hermes Agent 自动生成 · AI 日报
+    </div>
+</div>
+</body>
+</html>
